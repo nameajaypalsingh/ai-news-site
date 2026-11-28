@@ -1,5 +1,19 @@
 [
   {
+    "title": "(No AI) Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "pubDate": "2026-11-28T18:54:58.000Z",
+    "author": "Terrence O’Brien",
+    "content": "![Photo of blue Galaxy S26 Plus cameras](https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100)\n\n_[Android Authority](https://www.androidauthority.com/samsung-one-ui-9-5-recompose-photo-assist-apk-teardown-3739691/)_ found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you [change the angle of a photo](https://www.androidheadlines.com/2026/11/samsung-one-ui-9-5-recompose-photo-perspective.html) after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:\n\n> Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.\n\nAnd:\n\n> Move this slider to make background objects appear closer or farther away.\n\nThe Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)",
+    "contentSnippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:\nDrag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.\nAnd:\nMove this slider to make background objects appear closer or farther away.\nThe Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y …\nRead the full story at The Verge.",
+    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
+    "id": "https://www.theverge.com/?p=1045337",
+    "isoDate": "2026-11-28T18:54:58.000Z",
+    "source": "The Verge AI",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "samsung-is-testing-a-feature-that-changes-the-angle-of-photos-you-ve-already-taken"
+  },
+  {
     "title": "(No AI) Android’s DIY widgets are a bit of vibe-coding fun",
     "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
     "pubDate": "2026-11-27T14:00:00.000Z",
@@ -12,20 +26,6 @@
     "source": "The Verge AI",
     "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "slug": "android-s-diy-widgets-are-a-bit-of-vibe-coding-fun"
-  },
-  {
-    "title": "(No AI) 42 state AGs are trying to stop Character.AI from selling users’ chats",
-    "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-    "pubDate": "2026-11-26T09:54:40.000Z",
-    "author": "Terrence O’Brien",
-    "content": "![Vector illustration of the Character.ai logo.](https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nA coalition of [42 state attorneys general](https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/) is [trying to prevent](https://oag.ca.gov/system/files/attachments/press-docs/characterai.pdf) Character.AI from [selling off user data](https://www.theverge.com/policy/1011417/new-york-ag-characterai-bankruptcy) as it navigates Chapter 11 bankruptcy proceedings. In a [deluge](https://oag.maryland.gov/News/pages/Attorney-General-Brown-Challenges-Plan-to-Auction-Off-Character.AI-Users%E2%80%99-Private-Chats%2C-Including-Kids%E2%80%99-Data%2C-to-Highest-B.aspx) of [nearly](https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats) [identical](https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns) [press](https://www.ag.state.mn.us/Office/Communications/2026/11/23_CharacterAI.asp) releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - more than 2.1 million of them registered to minors - with no safeguards for the people whose conversations are being sold.\"\n\nIn October, Character.AI [filed for bankruptcy](https://www.theverge.com/ai-artificial-intelligence/1009802/character-ai-files-for-bankruptcy-disney) following [years](https://www.theverge.com/report/841610/ai-chatbot-suicide-safety-failure) of [scandals](https://www.theverge.com/ai-artificial-intelligence/1009463/character-ai-chats-encouraging-self-harm-detailed-in-unredacted-kentucky-lawsuit) and [legal challenges](https://www.theverge.com/news/858102/characterai-google-teen-suicide-settlement), including from [Disney](https://www.theverge.com/news/789451/its-curtains-for-ai-elsa-spider-man-and-darth-vader). Disney ended up buying some of the company's assets and [hiring its CEO](https://www.theverge.com/entertainment/997555/karandeep-anand-disney-character-ai), K …\n\n[Read the full story at The Verge.](https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats)",
-    "contentSnippet": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - more than 2.1 million of them registered to minors - with no safeguards for the people whose conversations are being sold.\"\nIn October, Character.AI filed for bankruptcy following years of scandals and legal challenges, including from Disney. Disney ended up buying some of the company's assets and hiring its CEO, K …\nRead the full story at The Verge.",
-    "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - [&#8230;]",
-    "id": "https://www.theverge.com/?p=1042620",
-    "isoDate": "2026-11-26T09:54:40.000Z",
-    "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "42-state-ags-are-trying-to-stop-character-ai-from-selling-users-chats"
   },
   {
     "title": "(No AI) GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -54,6 +54,28 @@
     "isoDate": "2026-11-24T11:00:00.000Z",
     "source": "OpenAI",
     "slug": "searching-for-distant-planets-with-astra"
+  },
+  {
+    "title": "(No AI) From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "pubDate": "Tue, 24 Nov 2026 13:07:53 +0000",
+    "content": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+    "contentSnippet": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+    "guid": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "isoDate": "2026-11-24T13:07:53.000Z",
+    "source": "Google DeepMind",
+    "slug": "from-spectrum-to-structure-identifying-molecules-with-mass-spec-skills-for-google-antigravity"
+  },
+  {
+    "title": "(No AI) Finding faster quantum algorithms with agents and formal verification",
+    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "pubDate": "Mon, 23 Nov 2026 16:59:40 +0000",
+    "content": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+    "contentSnippet": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+    "guid": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "isoDate": "2026-11-23T16:59:40.000Z",
+    "source": "Google DeepMind",
+    "slug": "finding-faster-quantum-algorithms-with-agents-and-formal-verification"
   },
   {
     "creator": "Joel Khalili",
