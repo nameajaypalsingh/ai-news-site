@@ -1,5 +1,19 @@
 [
   {
+    "title": "(No AI) Amazon launches AI office apps to challenge Microsoft and Google",
+    "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "pubDate": "2026-11-30T13:14:30.000Z",
+    "author": "Jess Weatherbed",
+    "content": "![Amazon Web Services logo on a yellow background.](https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nAmazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The [Quick Docs, Quick Sheets, and Quick Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work) tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, in contrast to what Amazon describes as \"bolted-on experiences\" in legacy apps like Microsoft Word and PowerPoint.\n\nThe new tools are being added to [AWS Quick](https://www.theverge.com/tech/797862/google-and-amazon-web-services-announce-competing-enterprise-ai-products-on-the-same-day), Amazon's AI-native workspace for businesses, and provide agent-first architecture, and live data connectivity that enables connected agent …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)",
+    "contentSnippet": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, in contrast to what Amazon describes as \"bolted-on experiences\" in legacy apps like Microsoft Word and PowerPoint.\nThe new tools are being added to AWS Quick, Amazon's AI-native workspace for businesses, and provide agent-first architecture, and live data connectivity that enables connected agent …\nRead the full story at The Verge.",
+    "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [&#8230;]",
+    "id": "https://www.theverge.com/?p=1046293",
+    "isoDate": "2026-11-30T13:14:30.000Z",
+    "source": "The Verge AI",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "amazon-launches-ai-office-apps-to-challenge-microsoft-and-google"
+  },
+  {
     "title": "(No AI) Jensen Huang scheduled to testify before Congress this week",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
     "pubDate": "2026-11-29T21:43:48.000Z",
@@ -12,20 +26,6 @@
     "source": "The Verge AI",
     "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "slug": "jensen-huang-scheduled-to-testify-before-congress-this-week"
-  },
-  {
-    "title": "(No AI) Samsung is testing a feature that changes the angle of photos you’ve already taken",
-    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-    "pubDate": "2026-11-28T18:54:58.000Z",
-    "author": "Terrence O’Brien",
-    "content": "![Photo of blue Galaxy S26 Plus cameras](https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100)\n\n_[Android Authority](https://www.androidauthority.com/samsung-one-ui-9-5-recompose-photo-assist-apk-teardown-3739691/)_ found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you [change the angle of a photo](https://www.androidheadlines.com/2026/11/samsung-one-ui-9-5-recompose-photo-perspective.html) after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:\n\n> Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.\n\nAnd:\n\n> Move this slider to make background objects appear closer or farther away.\n\nThe Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)",
-    "contentSnippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:\nDrag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.\nAnd:\nMove this slider to make background objects appear closer or farther away.\nThe Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y …\nRead the full story at The Verge.",
-    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
-    "id": "https://www.theverge.com/?p=1045337",
-    "isoDate": "2026-11-28T18:54:58.000Z",
-    "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "samsung-is-testing-a-feature-that-changes-the-angle-of-photos-you-ve-already-taken"
   },
   {
     "title": "(No AI) GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -56,37 +56,58 @@
     "slug": "searching-for-distant-planets-with-astra"
   },
   {
-    "creator": "Joel Khalili",
-    "title": "(No AI) A New Breed of Chip Runs AI Models Using Waves of Light",
-    "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-    "pubDate": "Fri, 27 Nov 2026 07:00:00 +0000",
-    "dc:creator": "Joel Khalili",
-    "content": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-    "contentSnippet": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-    "guid": "6b04870901c220242ab6816f",
-    "categories": [
-      "Business",
-      "Business / Artificial Intelligence"
-    ],
-    "isoDate": "2026-11-27T07:00:00.000Z",
-    "source": "Wired AI",
-    "slug": "a-new-breed-of-chip-runs-ai-models-using-waves-of-light"
+    "title": "(No AI) From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "pubDate": "Tue, 24 Nov 2026 13:07:53 +0000",
+    "content": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+    "contentSnippet": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+    "guid": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "isoDate": "2026-11-24T13:07:53.000Z",
+    "source": "Google DeepMind",
+    "slug": "from-spectrum-to-structure-identifying-molecules-with-mass-spec-skills-for-google-antigravity"
   },
   {
-    "creator": "Isabella Ward",
-    "title": "(No AI) Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-    "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-    "pubDate": "Thu, 26 Nov 2026 10:51:27 +0000",
-    "dc:creator": "Isabella Ward",
-    "content": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
-    "contentSnippet": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
-    "guid": "6b07095da2c32fc4ddb30859",
+    "title": "(No AI) Finding faster quantum algorithms with agents and formal verification",
+    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "pubDate": "Mon, 23 Nov 2026 16:59:40 +0000",
+    "content": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+    "contentSnippet": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+    "guid": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "isoDate": "2026-11-23T16:59:40.000Z",
+    "source": "Google DeepMind",
+    "slug": "finding-faster-quantum-algorithms-with-agents-and-formal-verification"
+  },
+  {
+    "creator": "Andy Greenberg",
+    "title": "(No AI) An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+    "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "pubDate": "Mon, 30 Nov 2026 08:00:00 +0000",
+    "dc:creator": "Andy Greenberg",
+    "content": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+    "contentSnippet": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+    "guid": "6b007bf086dbfc862f91bf79",
     "categories": [
-      "Business",
+      "Security",
+      "Security / Privacy"
+    ],
+    "isoDate": "2026-11-30T08:00:00.000Z",
+    "source": "Wired AI",
+    "slug": "an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of"
+  },
+  {
+    "creator": "Sam Cunningham",
+    "title": "(No AI) ‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+    "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+    "pubDate": "Mon, 30 Nov 2026 07:00:00 +0000",
+    "dc:creator": "Sam Cunningham",
+    "content": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+    "contentSnippet": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+    "guid": "6af43d35177044dab11aa537",
+    "categories": [
       "Business / Artificial Intelligence"
     ],
-    "isoDate": "2026-11-26T10:51:27.000Z",
+    "isoDate": "2026-11-30T07:00:00.000Z",
     "source": "Wired AI",
-    "slug": "meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains"
+    "slug": "like-being-friends-with-your-drug-dealer-inside-aa-for-ai"
   }
 ]
