@@ -1,59 +1,59 @@
 [
   {
-    "title": "(No AI) Amazon launches AI office apps to challenge Microsoft and Google",
-    "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-    "pubDate": "2026-11-30T13:14:30.000Z",
-    "author": "Jess Weatherbed",
-    "content": "![Amazon Web Services logo on a yellow background.](https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nAmazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The [Quick Docs, Quick Sheets, and Quick Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work) tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, in contrast to what Amazon describes as \"bolted-on experiences\" in legacy apps like Microsoft Word and PowerPoint.\n\nThe new tools are being added to [AWS Quick](https://www.theverge.com/tech/797862/google-and-amazon-web-services-announce-competing-enterprise-ai-products-on-the-same-day), Amazon's AI-native workspace for businesses, and provide agent-first architecture, and live data connectivity that enables connected agent …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)",
-    "contentSnippet": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, in contrast to what Amazon describes as \"bolted-on experiences\" in legacy apps like Microsoft Word and PowerPoint.\nThe new tools are being added to AWS Quick, Amazon's AI-native workspace for businesses, and provide agent-first architecture, and live data connectivity that enables connected agent …\nRead the full story at The Verge.",
-    "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [&#8230;]",
-    "id": "https://www.theverge.com/?p=1046293",
-    "isoDate": "2026-11-30T13:14:30.000Z",
+    "title": "(No AI) Anthropic says its AI hasn’t broken current encryption standards",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "pubDate": "2026-11-30T23:06:28.000Z",
+    "author": "Hayden Field",
+    "content": "![Illustration of a closed combination lock turning into pixels, implying a data breach or a lack of security.](https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nEarly Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis [posted](https://x.com/sweis/status/2126956656768799014) a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones [website](https://cirg.org/). The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" in today's encryption methods. The only other information was a placeholder link to a statement that hadn't yet been published (and [has since](https://cirg.org/statements/1/) appeared on the website).\n\nDespite how little information it delivered, the post's initial impact was explos …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world)",
+    "contentSnippet": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" in today's encryption methods. The only other information was a placeholder link to a statement that hadn't yet been published (and has since appeared on the website).\nDespite how little information it delivered, the post's initial impact was explos …\nRead the full story at The Verge.",
+    "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [&#8230;]",
+    "id": "https://www.theverge.com/?p=1047388",
+    "isoDate": "2026-11-30T23:06:28.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "amazon-launches-ai-office-apps-to-challenge-microsoft-and-google"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "anthropic-says-its-ai-hasn-t-broken-current-encryption-standards"
   },
   {
-    "title": "(No AI) Jensen Huang scheduled to testify before Congress this week",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-    "pubDate": "2026-11-29T21:43:48.000Z",
-    "author": "Terrence O’Brien",
-    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nNvidia's [on-again](https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated), [off-again](https://www.theverge.com/ai-artificial-intelligence/1031689/jensen-huang-nvidia-ceo-resigns) CEO is [scheduled](https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress) to [testify](https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang?CMP=bsky_gu#Echobox=1795974754) before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.\n\nOn Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company's sale of chips to intermediaries who may have been [smuggling them to China](https://www.theverge.com/tech/1043882/nvidias-most-powerful-chips-made-it-into-chinese-data-centers-linked-to-megaspeed). On Thursday, Huang will then have to face the Sen …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)",
-    "contentSnippet": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. \nOn Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company's sale of chips to intermediaries who may have been smuggling them to China. On Thursday, Huang will then have to face the Sen …\nRead the full story at The Verge.",
-    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
-    "id": "https://www.theverge.com/?p=1046023",
-    "isoDate": "2026-11-29T21:43:48.000Z",
+    "title": "(No AI) The College Board says SAT test taker data was breached with help from AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "pubDate": "2026-11-30T20:32:52.000Z",
+    "author": "Emma Roth",
+    "content": "![laptop with an apple on a stack of books](https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nThe College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as [reported earlier by NPR](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts). In [a blog post](https://newsroom.collegeboard.org/securityupdate), the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply for financial aid.\n\n\"We have no evidence of improper access to our repository of test scores and content,\" the College Board says, adding that the attacker may have submitted password reset requests \"in some cases.\"\n\nThe College Board tells NPR that the incident \"has the markings of being facil …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach)",
+    "contentSnippet": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply for financial aid.\n\"We have no evidence of improper access to our repository of test scores and content,\" the College Board says, adding that the attacker may have submitted password reset requests \"in some cases.\"\nThe College Board tells NPR that the incident \"has the markings of being facil …\nRead the full story at The Verge.",
+    "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to [&#8230;]",
+    "id": "https://www.theverge.com/?p=1047164",
+    "isoDate": "2026-11-30T20:32:52.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "jensen-huang-scheduled-to-testify-before-congress-this-week"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "the-college-board-says-sat-test-taker-data-was-breached-with-help-from-ai"
   },
   {
-    "title": "(No AI) GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "pubDate": "Tue, 24 Nov 2026 13:00:00 GMT",
-    "content": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "contentSnippet": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "guid": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "title": "(No AI) Netomi unlocks the agentic web for the enterprise",
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "content": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "contentSnippet": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "guid": "https://openai.com/business/customer-stories/netomi-2026",
     "categories": [
-      "Science"
+      "Startup"
     ],
-    "isoDate": "2026-11-24T13:00:00.000Z",
+    "isoDate": "2026-11-30T08:00:00.000Z",
     "source": "OpenAI",
-    "slug": "gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    "slug": "netomi-unlocks-the-agentic-web-for-the-enterprise"
   },
   {
-    "title": "(No AI) Searching for distant planets with Astra",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "pubDate": "Tue, 24 Nov 2026 11:00:00 GMT",
-    "content": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "contentSnippet": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "guid": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "title": "(No AI) People must remain in control of the future",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+    "content": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "contentSnippet": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "guid": "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "categories": [
-      "Science"
+      "Company"
     ],
-    "isoDate": "2026-11-24T11:00:00.000Z",
+    "isoDate": "2026-11-30T00:00:00.000Z",
     "source": "OpenAI",
-    "slug": "searching-for-distant-planets-with-astra"
+    "slug": "people-must-remain-in-control-of-the-future"
   },
   {
     "title": "(No AI) From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
@@ -78,6 +78,23 @@
     "slug": "finding-faster-quantum-algorithms-with-agents-and-formal-verification"
   },
   {
+    "creator": "Andy Greenberg, Lily Hay Newman",
+    "title": "(No AI) Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+    "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+    "pubDate": "Mon, 30 Nov 2026 18:02:03 +0000",
+    "dc:creator": "Andy Greenberg, Lily Hay Newman",
+    "content": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+    "contentSnippet": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+    "guid": "6b0d8934d5570fe7b8d8134d",
+    "categories": [
+      "Security",
+      "Security / Privacy"
+    ],
+    "isoDate": "2026-11-30T18:02:03.000Z",
+    "source": "Wired AI",
+    "slug": "relax-anthropic-probably-didn-t-break-encryption-but-it-could-pose-a-post-quantum-threat"
+  },
+  {
     "creator": "Andy Greenberg",
     "title": "(No AI) An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
     "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
@@ -93,21 +110,5 @@
     "isoDate": "2026-11-30T08:00:00.000Z",
     "source": "Wired AI",
     "slug": "an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of"
-  },
-  {
-    "creator": "Sam Cunningham",
-    "title": "(No AI) ‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-    "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-    "pubDate": "Mon, 30 Nov 2026 07:00:00 +0000",
-    "dc:creator": "Sam Cunningham",
-    "content": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-    "contentSnippet": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-    "guid": "6af43d35177044dab11aa537",
-    "categories": [
-      "Business / Artificial Intelligence"
-    ],
-    "isoDate": "2026-11-30T07:00:00.000Z",
-    "source": "Wired AI",
-    "slug": "like-being-friends-with-your-drug-dealer-inside-aa-for-ai"
   }
 ]
