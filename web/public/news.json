@@ -1,114 +1,89 @@
 [
   {
-    "title": "(No AI) Google will allow you to opt out of AI training without losing your search history",
-    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-    "pubDate": "2026-12-01T22:15:33.000Z",
+    "title": "(No AI) Google says its new Gemini 4 voice model is faster — and can speak before you do",
+    "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "pubDate": "2026-12-02T19:01:43.000Z",
     "author": "Emma Roth",
-    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nGoogle is [rolling out a new setting](https://blog.google/products-and-platforms/products/search/search-services-history-controls/) that lets you block its AI models from training on your activity without turning off your search history, as reported [earlier by _TechCrunch_](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/). It's a reversal of [a policy change](https://www.theverge.com/tech/947836/google-search-privacy-settings-images-audio) from earlier this year, which required you to switch off the \"Search Services History\" option to block AI training across Google's services, including Search, Maps, Shopping, Flights, News, Hotels, and Translate.\n\nHere's how Google explained the change:\n\n> We're introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)",
-    "contentSnippet": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI training across Google's services, including Search, Maps, Shopping, Flights, News, Hotels, and Translate.\nHere's how Google explained the change:\nWe're introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future …\n\nRead the full story at The Verge.",
-    "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI [&#8230;]",
-    "id": "https://www.theverge.com/?p=1048416",
-    "isoDate": "2026-12-01T22:15:33.000Z",
+    "content": "![The Gemini logo on a background of illustrated AI sparkles.](https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nGoogle is [launching Gemini 4 Live](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/), the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.\n\nGoogle says Aira, a service that connects blind or low-vision users with people who can remotely interpret visual information, is already testing Gemini 4 Live's proactive video feature to describe a user's surroundings and identify objects as they enter the frame. The feature is currently av …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)",
+    "contentSnippet": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.\nGoogle says Aira, a service that connects blind or low-vision users with people who can remotely interpret visual information, is already testing Gemini 4 Live's proactive video feature to describe a user's surroundings and identify objects as they enter the frame. The feature is currently av …\nRead the full story at The Verge.",
+    "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen [&#8230;]",
+    "id": "https://www.theverge.com/?p=1048977",
+    "isoDate": "2026-12-02T19:01:43.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "google-will-allow-you-to-opt-out-of-ai-training-without-losing-your-search-history"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "google-says-its-new-gemini-4-voice-model-is-faster-and-can-speak-before-you-do"
   },
   {
-    "title": "(No AI) Anthropic seemed poised to end privacy — then its research dropped",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-    "pubDate": "2026-12-01T21:07:43.000Z",
-    "author": "Hayden Field",
-    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nFor days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard [vital to internet platforms](https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world), financial infrastructure, and cryptocurrency.\n\nWith the release of new research, however, Anthropic says the standard underpinning the internet as we know it is safe for now. Instead, internal AI models have flagged a gap in the armor of post-quantum computing, a system scientists had thought was ultra-durable. That's not exactly a _good_ result …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)",
-    "contentSnippet": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency.\nWith the release of new research, however, Anthropic says the standard underpinning the internet as we know it is safe for now. Instead, internal AI models have flagged a gap in the armor of post-quantum computing, a system scientists had thought was ultra-durable. That's not exactly a good result …\nRead the full story at The Verge.",
-    "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [&#8230;]",
-    "id": "https://www.theverge.com/?p=1048360",
-    "isoDate": "2026-12-01T21:07:43.000Z",
+    "title": "(No AI) Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "pubDate": "2026-12-02T16:00:00.000Z",
+    "author": "Jess Weatherbed",
+    "content": "![Three examples of how Instagram’s new restrictions will appear around making unlabeled realistic AI content out of recommendations.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nCreators will be notified if Instagram detects and restricts unlabeled AI content. | Image: Meta\n\nMeta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations.\n\nThe new image labeling rule joins existing requirements for Instagram creators to disclose any photorealistic video or realistic-sounding audio generated using AI tools. This is Meta's latest attempt to tackle rising numbers of [AI influencers](https://www.theverge.com/ai-artificial-intelligence/911267/ai-influencers-coachella), [copycat content](https://mashable.com/tech/instagram-content-protection-ai-stolen-jokes), and deepfaked misinformation, which are get …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)",
+    "contentSnippet": "Creators will be notified if Instagram detects and restricts unlabeled AI content. | Image: Meta\t\n\nMeta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations.\nThe new image labeling rule joins existing requirements for Instagram creators to disclose any photorealistic video or realistic-sounding audio generated using AI tools. This is Meta's latest attempt to tackle rising numbers of AI influencers, copycat content, and deepfaked misinformation, which are get …\nRead the full story at The Verge.",
+    "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule [&#8230;]",
+    "id": "https://www.theverge.com/?p=1048699",
+    "isoDate": "2026-12-02T16:00:00.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "instagram-bans-unlabeled-realistic-ai-content-from-recommendations"
   },
   {
-    "title": "(No AI) OpenAI and AWS expand partnership at re:Invent",
-    "link": "https://openai.com/index/openai-aws-reinvent-2026",
-    "pubDate": "Tue, 01 Dec 2026 16:30:00 GMT",
-    "content": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-    "contentSnippet": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-    "guid": "https://openai.com/index/openai-aws-reinvent-2026",
+    "title": "(No AI) The demand for frontier intelligence",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
+    "content": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "contentSnippet": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "guid": "https://openai.com/index/the-demand-for-frontier-intelligence",
     "categories": [
-      "Company"
+      "Research"
     ],
-    "isoDate": "2026-12-01T16:30:00.000Z",
+    "isoDate": "2026-12-02T20:00:00.000Z",
     "source": "OpenAI",
-    "slug": "openai-and-aws-expand-partnership-at-re-invent"
+    "slug": "the-demand-for-frontier-intelligence"
   },
   {
-    "title": "(No AI) Netomi unlocks the agentic web for the enterprise",
-    "link": "https://openai.com/business/customer-stories/netomi-2026",
-    "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-    "content": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "contentSnippet": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "guid": "https://openai.com/business/customer-stories/netomi-2026",
-    "categories": [
-      "Startup"
-    ],
-    "isoDate": "2026-11-30T08:00:00.000Z",
+    "title": "(No AI) How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
+    "content": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "contentSnippet": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "guid": "https://openai.com/business/customer-stories/leave-a-nest",
+    "isoDate": "2026-12-02T20:00:00.000Z",
     "source": "OpenAI",
-    "slug": "netomi-unlocks-the-agentic-web-for-the-enterprise"
+    "slug": "how-leave-a-nest-s-cio-caught-an-outdated-slide-with-his-dot"
   },
   {
-    "title": "(No AI) CellGemma: Predicting cell responses to help accelerate cancer research",
-    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "pubDate": "Tue, 01 Dec 2026 17:01:46 +0000",
-    "content": "",
-    "contentSnippet": "",
-    "guid": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "isoDate": "2026-12-01T17:01:46.000Z",
-    "source": "Google DeepMind",
-    "slug": "cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
-  },
-  {
-    "title": "(No AI) Accurate scientific data curation and citation verification with Google Antigravity",
-    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "pubDate": "Tue, 01 Dec 2026 16:58:29 +0000",
-    "content": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "contentSnippet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "guid": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "isoDate": "2026-12-01T16:58:29.000Z",
-    "source": "Google DeepMind",
-    "slug": "accurate-scientific-data-curation-and-citation-verification-with-google-antigravity"
-  },
-  {
-    "creator": "Emily Mullin",
-    "title": "(No AI) Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-    "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-    "pubDate": "Tue, 01 Dec 2026 20:42:45 +0000",
-    "dc:creator": "Emily Mullin",
-    "content": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-    "contentSnippet": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-    "guid": "6b0d82a7fd066dcdf7a0b280",
+    "creator": "Molly Taft",
+    "title": "(No AI) New Human Rights Complaint Targets OpenAI’s Emissions",
+    "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+    "pubDate": "Thu, 03 Dec 2026 00:00:00 +0000",
+    "dc:creator": "Molly Taft",
+    "content": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+    "contentSnippet": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+    "guid": "6b105703871d67668bb3ed21",
     "categories": [
       "Science",
-      "Science / Biotech"
+      "Science / Environment"
     ],
-    "isoDate": "2026-12-01T20:42:45.000Z",
+    "isoDate": "2026-12-03T00:00:00.000Z",
     "source": "Wired AI",
-    "slug": "elon-musk-s-neuralink-widens-its-lead-in-the-brain-implant-race"
+    "slug": "new-human-rights-complaint-targets-openai-s-emissions"
   },
   {
     "creator": "Will Knight",
-    "title": "(No AI) Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-    "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-    "pubDate": "Tue, 01 Dec 2026 17:35:16 +0000",
+    "title": "(No AI) Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+    "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+    "pubDate": "Wed, 02 Dec 2026 19:38:13 +0000",
     "dc:creator": "Will Knight",
-    "content": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-    "contentSnippet": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-    "guid": "6b0ded8778f181a2cf2ef4aa",
+    "content": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+    "contentSnippet": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+    "guid": "6b0da3b0d67f7187a57343c2",
     "categories": [
       "Business",
       "Business / Artificial Intelligence"
     ],
-    "isoDate": "2026-12-01T17:35:16.000Z",
+    "isoDate": "2026-12-02T19:38:13.000Z",
     "source": "Wired AI",
-    "slug": "amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date"
+    "slug": "don-t-panic-ai-is-still-too-lazy-to-improve-itself-for-now"
   }
 ]
