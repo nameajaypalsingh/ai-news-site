@@ -1,5 +1,19 @@
 [
   {
+    "title": "(No AI) Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "pubDate": "2026-12-07T18:26:12.000Z",
+    "author": "Emma Roth",
+    "content": "![An illustration of a robotic face inside a computer](https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, [as reported earlier by _Bloomberg_](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful). In [an announcement on Monday](https://interoperable-context.org/letter), the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents:\n\n> Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves.\n\nThe group argue …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)",
+    "contentSnippet": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents:\nMoving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves.\nThe group argue …\nRead the full story at The Verge.",
+    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, [&#8230;]",
+    "id": "https://www.theverge.com/?p=1051371",
+    "isoDate": "2026-12-07T18:26:12.000Z",
+    "source": "The Verge AI",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "nvidia-microsoft-and-openai-team-up-to-connect-ai-agents"
+  },
+  {
     "title": "(No AI) Welcome to the age of AI paranoia",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
     "pubDate": "2026-12-07T12:30:00.000Z",
@@ -12,20 +26,6 @@
     "source": "The Verge AI",
     "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "slug": "welcome-to-the-age-of-ai-paranoia"
-  },
-  {
-    "title": "(No AI) Apple could build an App Store for AI agents",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "pubDate": "2026-12-06T19:11:59.000Z",
-    "author": "Terrence O’Brien",
-    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nWe know Apple is [racing](https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic) to turn Siri into a fully [agentic AI](https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing) chatbot and is working to integrate it with third-party services. There had been speculation that those [third-party extensions](https://www.theverge.com/tech/903162/apples-third-party-siri-extensions-ai-app-store) could get their own section of the App Store. But the latest from _Bloomberg's_ Mark Gurman suggests the company might go further, essentially [bundling an app with its own AI agent](https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU2OTU4OSwiZXhwIjoxNzk3MTc0Mzg5LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.Y1Qz_H4H-Urru7d6NVf1QUa1yLXcc0Zo4OrdIggIDyM) that Siri could hook into.\n\nThis would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it. But Gurman suggests that might not be enough to help the company catch up, calling it a \"legacy approach to software.\"\n\n…\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)",
-    "contentSnippet": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into.\nThis would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it. But Gurman suggests that might not be enough to help the company catch up, calling it a \"legacy approach to software.\"\n …\nRead the full story at The Verge.",
-    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
-    "id": "https://www.theverge.com/?p=1051081",
-    "isoDate": "2026-12-06T19:11:59.000Z",
-    "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "apple-could-build-an-app-store-for-ai-agents"
   },
   {
     "title": "(No AI) Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -54,6 +54,28 @@
     "isoDate": "2026-12-04T16:00:00.000Z",
     "source": "OpenAI",
     "slug": "expanding-ai-access-for-california-s-public-servants"
+  },
+  {
+    "title": "(No AI) CellGemma: Predicting cell responses to help accelerate cancer research",
+    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "pubDate": "Tue, 01 Dec 2026 17:01:46 +0000",
+    "content": "",
+    "contentSnippet": "",
+    "guid": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "isoDate": "2026-12-01T17:01:46.000Z",
+    "source": "Google DeepMind",
+    "slug": "cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+  },
+  {
+    "title": "(No AI) Accurate scientific data curation and citation verification with Google Antigravity",
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "pubDate": "Tue, 01 Dec 2026 16:58:29 +0000",
+    "content": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "contentSnippet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "guid": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "isoDate": "2026-12-01T16:58:29.000Z",
+    "source": "Google DeepMind",
+    "slug": "accurate-scientific-data-curation-and-citation-verification-with-google-antigravity"
   },
   {
     "creator": "Reece Rogers",
