@@ -1,59 +1,70 @@
 [
   {
-    "title": "(No AI) Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "pubDate": "2026-12-07T18:26:12.000Z",
+    "title": "(No AI) DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "pubDate": "2026-12-08T19:40:46.000Z",
     "author": "Emma Roth",
-    "content": "![An illustration of a robotic face inside a computer](https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, [as reported earlier by _Bloomberg_](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful). In [an announcement on Monday](https://interoperable-context.org/letter), the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents:\n\n> Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves.\n\nThe group argue …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)",
-    "contentSnippet": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents:\nMoving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves.\nThe group argue …\nRead the full story at The Verge.",
-    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, [&#8230;]",
-    "id": "https://www.theverge.com/?p=1051371",
-    "isoDate": "2026-12-07T18:26:12.000Z",
+    "content": "![Megaspeed’s logo](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nThe US Department of Justice [claims a Chinese tech executive](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by [the _Associated Press_](https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5) and [_The New York Times_](https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html). The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws.\n\nFederal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs, while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Hua …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj)",
+    "contentSnippet": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times. The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws.\nFederal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs, while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Hua …\nRead the full story at The Verge.",
+    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times. The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan \"Wally\" [&#8230;]",
+    "id": "https://www.theverge.com/?p=1052234",
+    "isoDate": "2026-12-08T19:40:46.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "nvidia-microsoft-and-openai-team-up-to-connect-ai-agents"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "doj-links-megaspeed-to-alleged-nvidia-chip-smuggling"
   },
   {
-    "title": "(No AI) Welcome to the age of AI paranoia",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-    "pubDate": "2026-12-07T12:30:00.000Z",
-    "author": "Charles Pulliam-Moore",
-    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&strip=all&crop=0,0,100,100)\n\nHollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't definitively there.\n\nLast week, DreamWorks dropped a new teaser for its upcoming _Shrek 5_ animated movie. The 10-second clip showed off updated designs for the film's cast of fantasy characters and gave fans a tiny taste of Mike Myers' and Eddie Murphy's performances. But the teaser also left some viewers with …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia)",
-    "contentSnippet": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't definitively there.\nLast week, DreamWorks dropped a new teaser for its upcoming Shrek 5 animated movie. The 10-second clip showed off updated designs for the film's cast of fantasy characters and gave fans a tiny taste of Mike Myers' and Eddie Murphy's performances. But the teaser also left some viewers with …\nRead the full story at The Verge.",
-    "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [&#8230;]",
-    "id": "https://www.theverge.com/?p=1049105",
-    "isoDate": "2026-12-07T12:30:00.000Z",
+    "title": "(No AI) Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "pubDate": "2026-12-08T18:21:20.000Z",
+    "author": "Lauren Feiner",
+    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nMicrosoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.\n\nSmith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat …\n\n[Read the full story at The Verge.](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)",
+    "contentSnippet": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.\nSmith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat …\nRead the full story at The Verge.",
+    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
+    "id": "https://www.theverge.com/?p=1052098",
+    "isoDate": "2026-12-08T18:21:20.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "welcome-to-the-age-of-ai-paranoia"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "microsoft-says-humanity-has-lost-control-of-ai-and-it-s-time-to-do-something-about-it"
   },
   {
-    "title": "(No AI) Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "pubDate": "Sat, 05 Dec 2026 09:00:00 GMT",
-    "content": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-    "contentSnippet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-    "guid": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "title": "(No AI) Perplexity builds and secures AI search with Codex and Daybreak",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+    "content": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "contentSnippet": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "guid": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "categories": [
-      "Security"
+      "Startup"
     ],
-    "isoDate": "2026-12-05T09:00:00.000Z",
+    "isoDate": "2026-12-08T08:00:00.000Z",
     "source": "OpenAI",
-    "slug": "joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptography"
+    "slug": "perplexity-builds-and-secures-ai-search-with-codex-and-daybreak"
   },
   {
-    "title": "(No AI) Expanding AI access for California’s public servants",
-    "link": "https://openai.com/index/expanding-ai-access-california-government",
-    "pubDate": "Fri, 04 Dec 2026 16:00:00 GMT",
-    "content": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-    "contentSnippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-    "guid": "https://openai.com/index/expanding-ai-access-california-government",
+    "title": "(No AI) Millennium expands access to OpenAI models and expertise",
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "pubDate": "Tue, 08 Dec 2026 05:00:00 GMT",
+    "content": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "contentSnippet": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "guid": "https://openai.com/index/millennium-expands-openai-access",
     "categories": [
-      "Global Affairs"
+      "Company"
     ],
-    "isoDate": "2026-12-04T16:00:00.000Z",
+    "isoDate": "2026-12-08T05:00:00.000Z",
     "source": "OpenAI",
-    "slug": "expanding-ai-access-for-california-s-public-servants"
+    "slug": "millennium-expands-access-to-openai-models-and-expertise"
+  },
+  {
+    "title": "(No AI) Nano Banana 3 brings precise creative control to your images",
+    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
+    "content": "",
+    "contentSnippet": "",
+    "guid": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "isoDate": "2026-12-08T14:20:38.000Z",
+    "source": "Google DeepMind",
+    "slug": "nano-banana-3-brings-precise-creative-control-to-your-images"
   },
   {
     "title": "(No AI) CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -67,49 +78,37 @@
     "slug": "cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
   },
   {
-    "title": "(No AI) Accurate scientific data curation and citation verification with Google Antigravity",
-    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "pubDate": "Tue, 01 Dec 2026 16:58:29 +0000",
-    "content": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "contentSnippet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "guid": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "isoDate": "2026-12-01T16:58:29.000Z",
-    "source": "Google DeepMind",
-    "slug": "accurate-scientific-data-curation-and-citation-verification-with-google-antigravity"
-  },
-  {
-    "creator": "Reece Rogers",
-    "title": "(No AI) Tidal Is Building a Safe Haven From AI Music Slop",
-    "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-    "pubDate": "Sun, 06 Dec 2026 12:00:00 +0000",
-    "dc:creator": "Reece Rogers",
-    "content": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-    "contentSnippet": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-    "guid": "6b12da992ea10ac8a3c0750d",
+    "creator": "Julian Chokkattu",
+    "title": "(No AI) Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+    "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+    "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
+    "dc:creator": "Julian Chokkattu",
+    "content": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+    "contentSnippet": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+    "guid": "6b16f79c657d4c5ba35b2781",
     "categories": [
       "Gear",
-      "Gear / Gear News and Events",
-      "Gear / Products / Apps"
+      "Gear / Gear News and Events"
     ],
-    "isoDate": "2026-12-06T12:00:00.000Z",
+    "isoDate": "2026-12-08T17:00:00.000Z",
     "source": "Wired AI",
-    "slug": "tidal-is-building-a-safe-haven-from-ai-music-slop"
+    "slug": "google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort"
   },
   {
-    "creator": "Lily Hay Newman",
-    "title": "(No AI) Vagueposting Is Fueling AI-Related Encryption Panic",
-    "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-    "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
-    "dc:creator": "Lily Hay Newman",
-    "content": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-    "contentSnippet": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-    "guid": "6b12c774717f7b716797df93",
+    "creator": "Isabella Ward",
+    "title": "(No AI) An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+    "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "pubDate": "Tue, 08 Dec 2026 08:53:06 +0000",
+    "dc:creator": "Isabella Ward",
+    "content": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+    "contentSnippet": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+    "guid": "6b16ae426bbd4126660051bf",
     "categories": [
-      "Security",
-      "Security / Privacy"
+      "Business",
+      "Business / Artificial Intelligence"
     ],
-    "isoDate": "2026-12-05T13:00:00.000Z",
+    "isoDate": "2026-12-08T08:53:06.000Z",
     "source": "Wired AI",
-    "slug": "vagueposting-is-fueling-ai-related-encryption-panic"
+    "slug": "an-ex-anthropic-researcher-wants-to-fix-ai-s-broken-safety-testing"
   }
 ]
