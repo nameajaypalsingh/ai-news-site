@@ -1,12 +1,26 @@
 [
   {
+    "title": "(No AI) Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "pubDate": "2026-12-08T21:31:00.000Z",
+    "author": "Emma Roth",
+    "content": "![Anthropic logo on an orange background.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nAnthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In [its announcement](https://claude.com/changelog/cyber-safeguards-cryptanalysis), Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\n\nThe safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\n\n[Cryptography](https://www.ibm.com/think/topics/cryptography) involves using math …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)",
+    "contentSnippet": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\nThe safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\nCryptography involves using math  …\nRead the full story at The Verge.",
+    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
+    "id": "https://www.theverge.com/?p=1052360",
+    "isoDate": "2026-12-08T21:31:00.000Z",
+    "source": "The Verge AI",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "anthropic-blocks-claude-from-cybersecurity-research-that-could-crack-encryption"
+  },
+  {
     "title": "(No AI) DOJ links Megaspeed to alleged Nvidia chip smuggling",
     "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
     "pubDate": "2026-12-08T19:40:46.000Z",
     "author": "Emma Roth",
-    "content": "![Megaspeed’s logo](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nThe US Department of Justice [claims a Chinese tech executive](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by [the _Associated Press_](https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5) and [_The New York Times_](https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html). The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws.\n\nFederal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs, while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Hua …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj)",
-    "contentSnippet": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times. The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws.\nFederal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs, while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Hua …\nRead the full story at The Verge.",
-    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times. The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan \"Wally\" [&#8230;]",
+    "content": "![Megaspeed’s logo](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nThe US Department of Justice [claims a Chinese tech executive](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by [_The Associated Press_](https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5) and [_The New York Times_](https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html). The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws.\n\nFederal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang's re …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj)",
+    "contentSnippet": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws.\nFederal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang's re …\nRead the full story at The Verge.",
+    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
     "id": "https://www.theverge.com/?p=1052234",
     "isoDate": "2026-12-08T19:40:46.000Z",
     "source": "The Verge AI",
@@ -14,18 +28,18 @@
     "slug": "doj-links-megaspeed-to-alleged-nvidia-chip-smuggling"
   },
   {
-    "title": "(No AI) Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-    "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-    "pubDate": "2026-12-08T18:21:20.000Z",
-    "author": "Lauren Feiner",
-    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nMicrosoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.\n\nSmith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat …\n\n[Read the full story at The Verge.](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)",
-    "contentSnippet": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.\nSmith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat …\nRead the full story at The Verge.",
-    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
-    "id": "https://www.theverge.com/?p=1052098",
-    "isoDate": "2026-12-08T18:21:20.000Z",
-    "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "microsoft-says-humanity-has-lost-control-of-ai-and-it-s-time-to-do-something-about-it"
+    "title": "(No AI) Scaling a coordinated response to critical vulnerabilities",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "pubDate": "Tue, 08 Dec 2026 18:00:00 GMT",
+    "content": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "contentSnippet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "guid": "https://openai.com/index/vulnerability-response-with-ai",
+    "categories": [
+      "Security"
+    ],
+    "isoDate": "2026-12-08T18:00:00.000Z",
+    "source": "OpenAI",
+    "slug": "scaling-a-coordinated-response-to-critical-vulnerabilities"
   },
   {
     "title": "(No AI) Perplexity builds and secures AI search with Codex and Daybreak",
@@ -40,42 +54,6 @@
     "isoDate": "2026-12-08T08:00:00.000Z",
     "source": "OpenAI",
     "slug": "perplexity-builds-and-secures-ai-search-with-codex-and-daybreak"
-  },
-  {
-    "title": "(No AI) Millennium expands access to OpenAI models and expertise",
-    "link": "https://openai.com/index/millennium-expands-openai-access",
-    "pubDate": "Tue, 08 Dec 2026 05:00:00 GMT",
-    "content": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-    "contentSnippet": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-    "guid": "https://openai.com/index/millennium-expands-openai-access",
-    "categories": [
-      "Company"
-    ],
-    "isoDate": "2026-12-08T05:00:00.000Z",
-    "source": "OpenAI",
-    "slug": "millennium-expands-access-to-openai-models-and-expertise"
-  },
-  {
-    "title": "(No AI) Nano Banana 3 brings precise creative control to your images",
-    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
-    "content": "",
-    "contentSnippet": "",
-    "guid": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "isoDate": "2026-12-08T14:20:38.000Z",
-    "source": "Google DeepMind",
-    "slug": "nano-banana-3-brings-precise-creative-control-to-your-images"
-  },
-  {
-    "title": "(No AI) CellGemma: Predicting cell responses to help accelerate cancer research",
-    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "pubDate": "Tue, 01 Dec 2026 17:01:46 +0000",
-    "content": "",
-    "contentSnippet": "",
-    "guid": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "isoDate": "2026-12-01T17:01:46.000Z",
-    "source": "Google DeepMind",
-    "slug": "cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
   },
   {
     "creator": "Julian Chokkattu",
