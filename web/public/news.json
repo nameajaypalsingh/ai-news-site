@@ -1,92 +1,116 @@
 [
   {
-    "title": "(No AI) Anthropic blocks Claude from cybersecurity research that could crack encryption",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "pubDate": "2026-12-08T21:31:00.000Z",
-    "author": "Emma Roth",
-    "content": "![Anthropic logo on an orange background.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nAnthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In [its announcement](https://claude.com/changelog/cyber-safeguards-cryptanalysis), Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\n\nThe safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\n\n[Cryptography](https://www.ibm.com/think/topics/cryptography) involves using math …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)",
-    "contentSnippet": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\nThe safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\nCryptography involves using math  …\nRead the full story at The Verge.",
-    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
-    "id": "https://www.theverge.com/?p=1052360",
-    "isoDate": "2026-12-08T21:31:00.000Z",
+    "title": "(No AI) OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "pubDate": "2026-12-09T23:19:04.000Z",
+    "author": "Stevie Bonifield",
+    "content": "![Promotional screenshots of violence intervention messages in ChatGPT](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI detailed [new safeguards in ChatGPT](https://openai.com/index/violence-interventions-in-chatgpt/) to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\"\n\nThe news arrives a day after [reports of updated filings](https://apnews.com/article/jesse-van-rootselaar-chatgpt-school-shooting-canada-b53134f0fbe813d54530cbadb1141495) in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25. Families of the victims have accused OpenAI of failing to [refer the suspected sh …](https://www.theverge.com/ai-artificial-intelligence/882814/tumbler-ridge-school-shooting-chatgpt)\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations)",
+    "contentSnippet": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\"\nThe news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25. Families of the victims have accused OpenAI of failing to refer the suspected sh …\nRead the full story at The Verge.",
+    "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
+    "id": "https://www.theverge.com/?p=1053443",
+    "isoDate": "2026-12-09T23:19:04.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "anthropic-blocks-claude-from-cybersecurity-research-that-could-crack-encryption"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "openai-says-chatgpt-has-new-interventions-for-conversations-involving-a-risk-of-violence-to-others"
   },
   {
-    "title": "(No AI) DOJ links Megaspeed to alleged Nvidia chip smuggling",
-    "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-    "pubDate": "2026-12-08T19:40:46.000Z",
-    "author": "Emma Roth",
-    "content": "![Megaspeed’s logo](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nThe US Department of Justice [claims a Chinese tech executive](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by [_The Associated Press_](https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5) and [_The New York Times_](https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html). The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws.\n\nFederal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang's re …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj)",
-    "contentSnippet": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws.\nFederal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang's re …\nRead the full story at The Verge.",
-    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
-    "id": "https://www.theverge.com/?p=1052234",
-    "isoDate": "2026-12-08T19:40:46.000Z",
+    "title": "(No AI) Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+    "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+    "pubDate": "2026-12-09T18:20:18.000Z",
+    "author": "Terrence O’Brien",
+    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nCloudflare CEO Matthew Prince has ignited a [firestorm](https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash) on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin.\n\nOn Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi [lashed out](https://x.com/rum_economy/status/2130048205580616191) at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed in to add, \"And it won't even require a quantum computer it turns out…\", which some have read as an allusion to the recent announcement by OpenAI and Anthropic that they had found \"[weaknesses](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)\" in the cryptography underlying much of the internet.\n\n> And it won't even require a quantum computer it t …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare)",
+    "contentSnippet": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. \nOn Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed in to add, \"And it won't even require a quantum computer it turns out…\", which some have read as an allusion to the recent announcement by OpenAI and Anthropic that they had found \"weaknesses\" in the cryptography underlying much of the internet.\n\n\nAnd it won't even require a quantum computer it t …\n\n\nRead the full story at The Verge.",
+    "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed [&#8230;]",
+    "id": "https://www.theverge.com/?p=1052926",
+    "isoDate": "2026-12-09T18:20:18.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "doj-links-megaspeed-to-alleged-nvidia-chip-smuggling"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "matthew-prince-s-security-warning-has-turned-x-into-crypto-vs-cloudflare"
   },
   {
-    "title": "(No AI) Scaling a coordinated response to critical vulnerabilities",
-    "link": "https://openai.com/index/vulnerability-response-with-ai",
-    "pubDate": "Tue, 08 Dec 2026 18:00:00 GMT",
-    "content": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-    "contentSnippet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-    "guid": "https://openai.com/index/vulnerability-response-with-ai",
+    "title": "(No AI) OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT",
+    "content": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "contentSnippet": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "guid": "https://openai.com/index/violence-interventions-in-chatgpt",
     "categories": [
-      "Security"
+      "Safety and Alignment"
     ],
-    "isoDate": "2026-12-08T18:00:00.000Z",
+    "isoDate": "2026-12-09T18:00:00.000Z",
     "source": "OpenAI",
-    "slug": "scaling-a-coordinated-response-to-critical-vulnerabilities"
+    "slug": "openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help-prevent-violence-related-harm"
   },
   {
-    "title": "(No AI) Perplexity builds and secures AI search with Codex and Daybreak",
-    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
-    "content": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-    "contentSnippet": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-    "guid": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "title": "(No AI) How Mazda and OpenAI are rethinking automotive design with Astra",
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
+    "content": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "contentSnippet": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "guid": "https://openai.com/index/mazda-openai-automotive-design-astra",
     "categories": [
-      "Startup"
+      "AI Adoption"
     ],
-    "isoDate": "2026-12-08T08:00:00.000Z",
+    "isoDate": "2026-12-09T16:00:00.000Z",
     "source": "OpenAI",
-    "slug": "perplexity-builds-and-secures-ai-search-with-codex-and-daybreak"
+    "slug": "how-mazda-and-openai-are-rethinking-automotive-design-with-astra"
   },
   {
-    "creator": "Julian Chokkattu",
-    "title": "(No AI) Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-    "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-    "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
-    "dc:creator": "Julian Chokkattu",
-    "content": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-    "contentSnippet": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-    "guid": "6b16f79c657d4c5ba35b2781",
-    "categories": [
-      "Gear",
-      "Gear / Gear News and Events"
-    ],
-    "isoDate": "2026-12-08T17:00:00.000Z",
-    "source": "Wired AI",
-    "slug": "google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort"
+    "title": "(No AI) Nano Banana 3 brings precise creative control to your images",
+    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
+    "content": "",
+    "contentSnippet": "",
+    "guid": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "isoDate": "2026-12-08T14:20:38.000Z",
+    "source": "Google DeepMind",
+    "slug": "nano-banana-3-brings-precise-creative-control-to-your-images"
   },
   {
-    "creator": "Isabella Ward",
-    "title": "(No AI) An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-    "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-    "pubDate": "Tue, 08 Dec 2026 08:53:06 +0000",
-    "dc:creator": "Isabella Ward",
-    "content": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
-    "contentSnippet": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
-    "guid": "6b16ae426bbd4126660051bf",
+    "title": "(No AI) CellGemma: Predicting cell responses to help accelerate cancer research",
+    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "pubDate": "Tue, 01 Dec 2026 17:01:46 +0000",
+    "content": "",
+    "contentSnippet": "",
+    "guid": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "isoDate": "2026-12-01T17:01:46.000Z",
+    "source": "Google DeepMind",
+    "slug": "cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+  },
+  {
+    "creator": "Caroline Haskins, Paresh Dave",
+    "title": "(No AI) Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+    "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+    "pubDate": "Wed, 09 Dec 2026 22:45:59 +0000",
+    "dc:creator": "Caroline Haskins, Paresh Dave",
+    "content": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+    "contentSnippet": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+    "guid": "6b183b1ce2f4f2fcd25aa09b",
     "categories": [
       "Business",
+      "Business / Regulation",
       "Business / Artificial Intelligence"
     ],
-    "isoDate": "2026-12-08T08:53:06.000Z",
+    "isoDate": "2026-12-09T22:45:59.000Z",
     "source": "Wired AI",
-    "slug": "an-ex-anthropic-researcher-wants-to-fix-ai-s-broken-safety-testing"
+    "slug": "nvidia-warns-investors-of-potential-financial-fallout-from-jensen-huang-scandal"
+  },
+  {
+    "creator": "Molly Taft",
+    "title": "(No AI) OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+    "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+    "pubDate": "Wed, 09 Dec 2026 21:00:00 +0000",
+    "dc:creator": "Molly Taft",
+    "content": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+    "contentSnippet": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+    "guid": "6b170f7788300a4973962f8b",
+    "categories": [
+      "Science",
+      "Science / Environment",
+      "Business"
+    ],
+    "isoDate": "2026-12-09T21:00:00.000Z",
+    "source": "Wired AI",
+    "slug": "openai-power-users-are-driving-up-water-and-energy-use"
   }
 ]
