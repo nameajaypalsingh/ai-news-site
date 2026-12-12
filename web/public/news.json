@@ -1,31 +1,31 @@
 [
   {
-    "title": "(No AI) Google’s SynthID Detector is checking for C2PA metadata now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-    "pubDate": "2026-12-11T23:13:05.000Z",
-    "author": "Stevie Bonifield",
-    "content": "![A promotional screenshot of Google’s SynthID Detector showing C2PA metadata](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nNow Google's SynthID Detector can also [spot C2PA content credentials](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/), to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\n\nSynthID is a [Google-developed watermarking approach](https://www.theverge.com/2023/8/29/23849107/synthid-google-deepmind-ai-image-detector) that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [OpenAI](https://www.theverge.com/ai-artificial-intelligence/933442/openai-synthid-content-credentials-c2pa-expansion), Nvidia, Kakao, and Apple. [C2PA content credentials](https://www.theverge.com/2024/8/21/24223932/c2pa-standard-verify-ai-generated-images-content-credentials) have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or tools they used to create and edit it, assets us …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)",
-    "contentSnippet": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\nSynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or tools they used to create and edit it, assets us …\nRead the full story at The Verge.",
-    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
-    "id": "https://www.theverge.com/?p=1055315",
-    "isoDate": "2026-12-11T23:13:05.000Z",
+    "title": "(No AI) Researchers derailed AI cyberattacks with video games",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "pubDate": "2026-12-12T19:13:02.000Z",
+    "author": "Terrence O’Brien",
+    "content": "![Illustration of a robot playing video games.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nSecurity firm [Tracebit](https://tracebit.com/blog/agents-play-games) demonstrated that, in some cases, [video games could distract AI agents](https://agentic.tracebit.com/agents-play-games/) tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely.\n\nWhile some of the more advanced models seemed able to quickly …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)",
+    "contentSnippet": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely.\nWhile some of the more advanced models seemed able to quickly …\nRead the full story at The Verge.",
+    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+    "id": "https://www.theverge.com/?p=1055420",
+    "isoDate": "2026-12-12T19:13:02.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "google-s-synthid-detector-is-checking-for-c2pa-metadata-now"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "researchers-derailed-ai-cyberattacks-with-video-games"
   },
   {
-    "title": "(No AI) OpenAI says GPT-6.3 Astra now natively understands video and audio",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "pubDate": "2026-12-11T19:00:00.000Z",
-    "author": "Emma Roth",
-    "content": "![An image of the Earth that says “Introducing GPT-6.3 Astra”](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI is [rolling out GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/), its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, [GPT-6.3 Astra](https://deploymentsafety.openai.com/gpt-6-3-astra) can process this information directly.\n\nThe result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)",
-    "contentSnippet": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.\nThe result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and  …\nRead the full story at The Verge.",
-    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major [&#8230;]",
-    "id": "https://www.theverge.com/?p=1054987",
-    "isoDate": "2026-12-11T19:00:00.000Z",
+    "title": "(No AI) OpenAI’s new water and power numbers are missing the big picture",
+    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "pubDate": "2026-12-12T17:24:57.000Z",
+    "author": "Justine Calma",
+    "content": "![Photo collage of a data center.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.\n\nIn a new [technical report](https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf) and [blog post](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed.\n\nBut buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadows.\n\n> \"It measures queries, not communities.\"\n\nGi …\n\n[Read the full story at The Verge.](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)",
+    "contentSnippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.\nIn a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed.\nBut buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadows.\n\n\"It measures queries, not communities.\"\n\nGi …\nRead the full story at The Verge.",
+    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+    "id": "https://www.theverge.com/?p=1055225",
+    "isoDate": "2026-12-12T17:24:57.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "openai-says-gpt-6-3-astra-now-natively-understands-video-and-audio"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "openai-s-new-water-and-power-numbers-are-missing-the-big-picture"
   },
   {
     "title": "(No AI) Introducing GPT‑6.3 Astra",
@@ -53,61 +53,37 @@
     "slug": "how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs"
   },
   {
-    "title": "(No AI) Easing power grid congestion",
-    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "pubDate": "Fri, 11 Dec 2026 14:59:34 +0000",
-    "content": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "contentSnippet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "guid": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "isoDate": "2026-12-11T14:59:34.000Z",
-    "source": "Google DeepMind",
-    "slug": "easing-power-grid-congestion"
-  },
-  {
-    "title": "(No AI) Accurate, robust transcription for real-world audio",
-    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "pubDate": "Thu, 10 Dec 2026 17:06:40 +0000",
-    "content": "",
-    "contentSnippet": "",
-    "guid": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "isoDate": "2026-12-10T17:06:40.000Z",
-    "source": "Google DeepMind",
-    "slug": "accurate-robust-transcription-for-real-world-audio"
-  },
-  {
-    "creator": "Louise Matsakis",
-    "title": "(No AI) The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-    "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-    "pubDate": "Fri, 11 Dec 2026 00:00:13 +0000",
-    "dc:creator": "Louise Matsakis",
-    "content": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-    "contentSnippet": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-    "guid": "6b19f250149c1049d70dbfaa",
+    "creator": "Lily Hay Newman, Matt Burgess",
+    "title": "(No AI) AI Security Risks Have Created a ‘Closing Window of Peril’",
+    "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
+    "dc:creator": "Lily Hay Newman, Matt Burgess",
+    "content": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+    "contentSnippet": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+    "guid": "6b1c2b2940c48cf81b013fa3",
     "categories": [
-      "Business",
-      "Business / Artificial Intelligence"
+      "Security",
+      "Security / Cyberattacks and Hacks"
     ],
-    "isoDate": "2026-12-11T00:00:13.000Z",
+    "isoDate": "2026-12-12T13:00:00.000Z",
     "source": "Wired AI",
-    "slug": "the-real-questions-about-america-s-chip-war-with-china-are-getting-lost-in-the-nvidia-spectacle"
+    "slug": "ai-security-risks-have-created-a-closing-window-of-peril"
   },
   {
-    "creator": "Hugo Lowell",
-    "title": "(No AI) Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-    "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-    "pubDate": "Thu, 10 Dec 2026 23:21:20 +0000",
-    "dc:creator": "Hugo Lowell",
-    "content": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-    "contentSnippet": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-    "guid": "6b1ada2149ca2e53a8fe5e17",
+    "creator": "Fernanda González",
+    "title": "(No AI) WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+    "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
+    "dc:creator": "Fernanda González",
+    "content": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+    "contentSnippet": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+    "guid": "6b19aadeaa8da585b62c976a",
     "categories": [
-      "Politics",
-      "Politics / Politics News",
-      "Business",
-      "Business / Big Tech"
+      "Gear",
+      "Gear / How To and Advice"
     ],
-    "isoDate": "2026-12-10T23:21:20.000Z",
+    "isoDate": "2026-12-12T10:30:00.000Z",
     "source": "Wired AI",
-    "slug": "jensen-huang-s-classified-testimony-enrages-members-of-house-intel-committee"
+    "slug": "whatsapp-is-launching-a-scam-alert-tool-here-s-how-it-works"
   }
 ]
