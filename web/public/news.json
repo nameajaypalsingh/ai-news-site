@@ -1,59 +1,78 @@
 [
   {
-    "title": "(No AI) After outcry, Chamberlain decides it doesn’t own your data",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-    "pubDate": "2026-12-11T09:07:13.000Z",
-    "author": "Sean Hollister",
-    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nOn Friday, we told you how garage door opener giant Chamberlain had [seemingly given itself a forever license to do anything it wants with your data](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license), including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. It edited the document today to remove a lot - but not all - of the worrying language.\n\n[The January 6th Terms of Service](https://www.myq.com/terms-of-use-2027) now clearly state that Chamberlain Group (CG) does _not_ own your content, and that any AI training on your videos will be opt-in.\n\n\"As between you and CG, you retain all of your ownership rights in …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property)",
-    "contentSnippet": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. It edited the document today to remove a lot - but not all - of the worrying language.\nThe January 6th Terms of Service now clearly state that Chamberlain Group (CG) does not own your content, and that any AI training on your videos will be opt-in.\n\"As between you and CG, you retain all of your ownership rights in  …\nRead the full story at The Verge.",
-    "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. [&#8230;]",
-    "id": "https://www.theverge.com/?p=1054318",
-    "isoDate": "2026-12-11T09:07:13.000Z",
+    "title": "(No AI) Google’s SynthID Detector is checking for C2PA metadata now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "pubDate": "2026-12-11T23:13:05.000Z",
+    "author": "Stevie Bonifield",
+    "content": "![A promotional screenshot of Google’s SynthID Detector showing C2PA metadata](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nNow Google's SynthID Detector can also [spot C2PA content credentials](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/), to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\n\nSynthID is a [Google-developed watermarking approach](https://www.theverge.com/2023/8/29/23849107/synthid-google-deepmind-ai-image-detector) that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [OpenAI](https://www.theverge.com/ai-artificial-intelligence/933442/openai-synthid-content-credentials-c2pa-expansion), Nvidia, Kakao, and Apple. [C2PA content credentials](https://www.theverge.com/2024/8/21/24223932/c2pa-standard-verify-ai-generated-images-content-credentials) have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or tools they used to create and edit it, assets us …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)",
+    "contentSnippet": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\nSynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or tools they used to create and edit it, assets us …\nRead the full story at The Verge.",
+    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
+    "id": "https://www.theverge.com/?p=1055315",
+    "isoDate": "2026-12-11T23:13:05.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "after-outcry-chamberlain-decides-it-doesn-t-own-your-data"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "google-s-synthid-detector-is-checking-for-c2pa-metadata-now"
   },
   {
-    "title": "(No AI) The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "pubDate": "2026-12-10T21:59:56.000Z",
-    "author": "Jay Peters",
-    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nApple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to [HomeView Software Version 27.3](https://support.apple.com/en-us/127196), which launched today as the first major software update for the [recently-released smart display](https://www.theverge.com/tech/1031726/apple-homeview-review-smart-display-homekit), [as reported by _9to5Mac_](https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/).\n\nAs part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated home screen Siri icon as another way to jump into a …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)",
-    "contentSnippet": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.\nAs part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated home screen Siri icon as another way to jump into a …\nRead the full story at The Verge.",
-    "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
-    "id": "https://www.theverge.com/?p=1054113",
-    "isoDate": "2026-12-10T21:59:56.000Z",
+    "title": "(No AI) OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "pubDate": "2026-12-11T19:00:00.000Z",
+    "author": "Emma Roth",
+    "content": "![An image of the Earth that says “Introducing GPT-6.3 Astra”](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI is [rolling out GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/), its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, [GPT-6.3 Astra](https://deploymentsafety.openai.com/gpt-6-3-astra) can process this information directly.\n\nThe result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)",
+    "contentSnippet": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.\nThe result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and  …\nRead the full story at The Verge.",
+    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major [&#8230;]",
+    "id": "https://www.theverge.com/?p=1054987",
+    "isoDate": "2026-12-11T19:00:00.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "the-homeview-s-first-big-update-lets-you-chat-with-ai-assistants-like-chatgpt-and-claude"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "openai-says-gpt-6-3-astra-now-natively-understands-video-and-audio"
   },
   {
-    "title": "(No AI) Investing in San Francisco",
-    "link": "https://openai.com/index/investing-in-san-francisco-housing",
-    "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
-    "content": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "contentSnippet": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "guid": "https://openai.com/index/investing-in-san-francisco-housing",
+    "title": "(No AI) Introducing GPT‑6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "pubDate": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "content": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "contentSnippet": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "guid": "https://openai.com/index/introducing-gpt-6-3-astra",
     "categories": [
-      "Global Affairs"
+      "Product"
     ],
-    "isoDate": "2026-12-10T15:00:00.000Z",
+    "isoDate": "2026-12-11T19:00:00.000Z",
     "source": "OpenAI",
-    "slug": "investing-in-san-francisco"
+    "slug": "introducing-gpt-6-3-astra"
   },
   {
-    "title": "(No AI) Honoring human rights defenders",
-    "link": "https://openai.com/index/honoring-human-rights-defenders",
-    "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
-    "content": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "contentSnippet": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "guid": "https://openai.com/index/honoring-human-rights-defenders",
-    "categories": [
-      "Global Affairs"
-    ],
-    "isoDate": "2026-12-10T14:00:00.000Z",
+    "title": "(No AI) How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "content": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "contentSnippet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "guid": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "isoDate": "2026-12-11T00:00:00.000Z",
     "source": "OpenAI",
-    "slug": "honoring-human-rights-defenders"
+    "slug": "how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs"
+  },
+  {
+    "title": "(No AI) Easing power grid congestion",
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "pubDate": "Fri, 11 Dec 2026 14:59:34 +0000",
+    "content": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "contentSnippet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "guid": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "isoDate": "2026-12-11T14:59:34.000Z",
+    "source": "Google DeepMind",
+    "slug": "easing-power-grid-congestion"
+  },
+  {
+    "title": "(No AI) Accurate, robust transcription for real-world audio",
+    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "pubDate": "Thu, 10 Dec 2026 17:06:40 +0000",
+    "content": "",
+    "contentSnippet": "",
+    "guid": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "isoDate": "2026-12-10T17:06:40.000Z",
+    "source": "Google DeepMind",
+    "slug": "accurate-robust-transcription-for-real-world-audio"
   },
   {
     "creator": "Louise Matsakis",
