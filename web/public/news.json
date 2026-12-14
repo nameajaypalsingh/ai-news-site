@@ -1,89 +1,89 @@
 [
   {
-    "title": "(No AI) Researchers derailed AI cyberattacks with video games",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "pubDate": "2026-12-12T19:13:02.000Z",
-    "author": "Terrence O’Brien",
-    "content": "![Illustration of a robot playing video games.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nSecurity firm [Tracebit](https://tracebit.com/blog/agents-play-games) demonstrated that, in some cases, [video games could distract AI agents](https://agentic.tracebit.com/agents-play-games/) tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely.\n\nWhile some of the more advanced models seemed able to quickly …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)",
-    "contentSnippet": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely.\nWhile some of the more advanced models seemed able to quickly …\nRead the full story at The Verge.",
-    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
-    "id": "https://www.theverge.com/?p=1055420",
-    "isoDate": "2026-12-12T19:13:02.000Z",
+    "title": "(No AI) OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "pubDate": "2026-12-14T19:00:00.000Z",
+    "author": "Emma Roth",
+    "content": "![The OpenAI and Skydive logos](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's [calling the speedier interface Skydive](https://openai.com/index/meet-skydive/), and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities.\n\n[Anthropic](https://www.theverge.com/ai-artificial-intelligence/1041882/anthropic-artifact-desktop-apps-mac-windows), [Perplexity](https://www.theverge.com/ai-artificial-intelligence/971750/perplexity-personal-computer-windows-ai-agents), [Google](https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use), and [Microsoft](https://www.theverge.com/tech/1007113/microsoft-windows-copilot-ai-control-search-hybrid-intelligence) have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use)",
+    "contentSnippet": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities.\nAnthropic, Perplexity, Google, and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl …\nRead the full story at The Verge.",
+    "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, [&#8230;]",
+    "id": "https://www.theverge.com/?p=1055846",
+    "isoDate": "2026-12-14T19:00:00.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "researchers-derailed-ai-cyberattacks-with-video-games"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "openai-claims-chatgpt-will-use-your-computer-faster-than-you-can-with-skydive"
   },
   {
-    "title": "(No AI) OpenAI’s new water and power numbers are missing the big picture",
-    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-    "pubDate": "2026-12-12T17:24:57.000Z",
-    "author": "Justine Calma",
-    "content": "![Photo collage of a data center.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.\n\nIn a new [technical report](https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf) and [blog post](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed.\n\nBut buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadows.\n\n> \"It measures queries, not communities.\"\n\nGi …\n\n[Read the full story at The Verge.](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)",
-    "contentSnippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.\nIn a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed.\nBut buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadows.\n\n\"It measures queries, not communities.\"\n\nGi …\nRead the full story at The Verge.",
-    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
-    "id": "https://www.theverge.com/?p=1055225",
-    "isoDate": "2026-12-12T17:24:57.000Z",
+    "title": "(No AI) Apple’s iOS 27.3 update expands Siri AI",
+    "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "pubDate": "2026-12-14T18:32:19.000Z",
+    "author": "Jess Weatherbed",
+    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nApple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with [iOS 27 in September](https://www.theverge.com/news/994756/apple-ios-27-launch-iphone-siri-ai-update), with [_Bloomberg_](https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking) reporting that even bigger multitasking-focused updates are expected for [iOS 28 next year](https://www.theverge.com/tech/1055546/apple-is-planning-a-flood-of-splashy-launches-for-the-iphones-20th-anniversary), in line with the iPhone's 20th anniversary.\n\nWith iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)",
+    "contentSnippet": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year, in line with the iPhone's 20th anniversary.\nWith iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to  …\nRead the full story at The Verge.",
+    "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS [&#8230;]",
+    "id": "https://www.theverge.com/?p=1055610",
+    "isoDate": "2026-12-14T18:32:19.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "openai-s-new-water-and-power-numbers-are-missing-the-big-picture"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "apple-s-ios-27-3-update-expands-siri-ai"
   },
   {
-    "title": "(No AI) Introducing GPT‑6.3 Astra",
-    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "pubDate": "Fri, 11 Dec 2026 19:00:00 GMT",
-    "content": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-    "contentSnippet": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-    "guid": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "title": "(No AI) OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "link": "https://openai.com/index/norad-tracks-santa-2026",
+    "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
+    "content": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "contentSnippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "guid": "https://openai.com/index/norad-tracks-santa-2026",
+    "isoDate": "2026-12-14T20:00:00.000Z",
+    "source": "OpenAI",
+    "slug": "openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa"
+  },
+  {
+    "title": "(No AI) Meet Skydive",
+    "link": "https://openai.com/index/meet-skydive",
+    "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "content": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "contentSnippet": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "guid": "https://openai.com/index/meet-skydive",
     "categories": [
       "Product"
     ],
-    "isoDate": "2026-12-11T19:00:00.000Z",
+    "isoDate": "2026-12-14T18:00:00.000Z",
     "source": "OpenAI",
-    "slug": "introducing-gpt-6-3-astra"
-  },
-  {
-    "title": "(No AI) How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-    "content": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-    "contentSnippet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-    "guid": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "isoDate": "2026-12-11T00:00:00.000Z",
-    "source": "OpenAI",
-    "slug": "how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs"
+    "slug": "meet-skydive"
   },
   {
     "creator": "Reece Rogers",
-    "title": "(No AI) I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-    "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-    "pubDate": "Sun, 13 Dec 2026 11:30:00 +0000",
+    "title": "(No AI) Google Takes on Meta’s Muse With Gemini Agent",
+    "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+    "pubDate": "Mon, 14 Dec 2026 17:01:57 +0000",
     "dc:creator": "Reece Rogers",
-    "content": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-    "contentSnippet": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-    "guid": "6b1b75b9f7afdbffc0efb20d",
+    "content": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+    "contentSnippet": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+    "guid": "6b2001264618bbb54e303802",
     "categories": [
       "Gear",
       "Gear / Gear News and Events"
     ],
-    "isoDate": "2026-12-13T11:30:00.000Z",
+    "isoDate": "2026-12-14T17:01:57.000Z",
     "source": "Wired AI",
-    "slug": "i-tried-google-s-nano-banana-3-and-ai-s-editing-era-is-officially-here"
+    "slug": "google-takes-on-meta-s-muse-with-gemini-agent"
   },
   {
-    "creator": "Lily Hay Newman, Matt Burgess",
-    "title": "(No AI) AI Security Risks Have Created a ‘Closing Window of Peril’",
-    "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-    "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
-    "dc:creator": "Lily Hay Newman, Matt Burgess",
-    "content": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-    "contentSnippet": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-    "guid": "6b1c2b2940c48cf81b013fa3",
+    "creator": "Ej Dickson ",
+    "title": "(No AI) That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+    "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+    "pubDate": "Mon, 14 Dec 2026 12:00:00 +0000",
+    "dc:creator": "Ej Dickson ",
+    "content": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+    "contentSnippet": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+    "guid": "6af34e900564910d4f1b8d84",
     "categories": [
-      "Security",
-      "Security / Cyberattacks and Hacks"
+      "Culture",
+      "Culture / Digital Culture"
     ],
-    "isoDate": "2026-12-12T13:00:00.000Z",
+    "isoDate": "2026-12-14T12:00:00.000Z",
     "source": "Wired AI",
-    "slug": "ai-security-risks-have-created-a-closing-window-of-peril"
+    "slug": "that-viral-anti-trump-ai-slop-account-is-run-by-an-antisemitic-merch-store"
   }
 ]
