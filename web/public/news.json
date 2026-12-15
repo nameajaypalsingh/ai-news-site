@@ -1,89 +1,115 @@
 [
   {
-    "title": "(No AI) OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "pubDate": "2026-12-14T19:00:00.000Z",
-    "author": "Emma Roth",
-    "content": "![The OpenAI and Skydive logos](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's [calling the speedier interface Skydive](https://openai.com/index/meet-skydive/), and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities.\n\n[Anthropic](https://www.theverge.com/ai-artificial-intelligence/1041882/anthropic-artifact-desktop-apps-mac-windows), [Perplexity](https://www.theverge.com/ai-artificial-intelligence/971750/perplexity-personal-computer-windows-ai-agents), [Google](https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use), and [Microsoft](https://www.theverge.com/tech/1007113/microsoft-windows-copilot-ai-control-search-hybrid-intelligence) have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use)",
-    "contentSnippet": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities.\nAnthropic, Perplexity, Google, and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl …\nRead the full story at The Verge.",
-    "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, [&#8230;]",
-    "id": "https://www.theverge.com/?p=1055846",
-    "isoDate": "2026-12-14T19:00:00.000Z",
+    "title": "(No AI) Google’s Lyria 4 lays out a song’s structure before generating it",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "pubDate": "2026-12-15T18:12:17.000Z",
+    "author": "Stevie Bonifield",
+    "content": "![A screenshot of a promotional video for Google’s Lyria 4 model](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nLyria 4, the latest version of [Google's music-making AI](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/), will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song.\n\nThe expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google says you can use to \"extract, swap, or re-orchestrate instruments around vocals or melodies, or create covers that preserve exact vocals while repla …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)",
+    "contentSnippet": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song.\nThe expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google says you can use to \"extract, swap, or re-orchestrate instruments around vocals or melodies, or create covers that preserve exact vocals while repla …\nRead the full story at The Verge.",
+    "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing [&#8230;]",
+    "id": "https://www.theverge.com/?p=1056741",
+    "isoDate": "2026-12-15T18:12:17.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "openai-claims-chatgpt-will-use-your-computer-faster-than-you-can-with-skydive"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "google-s-lyria-4-lays-out-a-song-s-structure-before-generating-it"
   },
   {
-    "title": "(No AI) Apple’s iOS 27.3 update expands Siri AI",
-    "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-    "pubDate": "2026-12-14T18:32:19.000Z",
-    "author": "Jess Weatherbed",
-    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nApple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with [iOS 27 in September](https://www.theverge.com/news/994756/apple-ios-27-launch-iphone-siri-ai-update), with [_Bloomberg_](https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking) reporting that even bigger multitasking-focused updates are expected for [iOS 28 next year](https://www.theverge.com/tech/1055546/apple-is-planning-a-flood-of-splashy-launches-for-the-iphones-20th-anniversary), in line with the iPhone's 20th anniversary.\n\nWith iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)",
-    "contentSnippet": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year, in line with the iPhone's 20th anniversary.\nWith iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to  …\nRead the full story at The Verge.",
-    "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS [&#8230;]",
-    "id": "https://www.theverge.com/?p=1055610",
-    "isoDate": "2026-12-14T18:32:19.000Z",
+    "title": "(No AI) Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "pubDate": "2026-12-15T16:46:04.000Z",
+    "author": "Stevie Bonifield",
+    "content": "![An image of the Wikipedia logo on a blue and black background](https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nThe Wikimedia Foundation, the nonprofit that hosts Wikipedia, [said in a blog post](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/) that price hikes from the ongoing [shortage of RAM](https://www.theverge.com/news/839353/pc-ram-shortage-pricing-spike-news) and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs.\n\nIncreases in traffic from AI bots and scrapers are making the situation even worse:\n\n> \"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)",
+    "contentSnippet": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs.\nIncreases in traffic from AI bots and scrapers are making the situation even worse:\n\"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed …\n\nRead the full story at The Verge.",
+    "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its [&#8230;]",
+    "id": "https://www.theverge.com/?p=1056516",
+    "isoDate": "2026-12-15T16:46:04.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "apple-s-ios-27-3-update-expands-siri-ai"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "wikimedia-says-its-hardware-costs-have-tripled-and-ai-bot-traffic-isn-t-helping"
   },
   {
-    "title": "(No AI) OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "link": "https://openai.com/index/norad-tracks-santa-2026",
-    "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
-    "content": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-    "contentSnippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-    "guid": "https://openai.com/index/norad-tracks-santa-2026",
-    "isoDate": "2026-12-14T20:00:00.000Z",
-    "source": "OpenAI",
-    "slug": "openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa"
-  },
-  {
-    "title": "(No AI) Meet Skydive",
-    "link": "https://openai.com/index/meet-skydive",
-    "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT",
-    "content": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-    "contentSnippet": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-    "guid": "https://openai.com/index/meet-skydive",
+    "title": "(No AI) The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "content": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "contentSnippet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "guid": "https://openai.com/index/the-judgement-bubble",
     "categories": [
-      "Product"
+      "Intelligence Age"
     ],
-    "isoDate": "2026-12-14T18:00:00.000Z",
+    "isoDate": "2026-12-15T18:00:00.000Z",
     "source": "OpenAI",
-    "slug": "meet-skydive"
+    "slug": "the-judgement-bubble"
+  },
+  {
+    "title": "(No AI) Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "content": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "contentSnippet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "guid": "https://openai.com/index/dynamic-weird-machine-programming",
+    "categories": [
+      "Research"
+    ],
+    "isoDate": "2026-12-15T18:00:00.000Z",
+    "source": "OpenAI",
+    "slug": "dynamic-weird-machine-programming"
+  },
+  {
+    "title": "(No AI) Lyria 4: Evolving music generation into co-production",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "pubDate": "Tue, 15 Dec 2026 18:01:30 +0000",
+    "content": "",
+    "contentSnippet": "",
+    "guid": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "isoDate": "2026-12-15T18:01:30.000Z",
+    "source": "Google DeepMind",
+    "slug": "lyria-4-evolving-music-generation-into-co-production"
+  },
+  {
+    "title": "(No AI) How Gemini 4 is helping scientists accelerate their research",
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "pubDate": "Tue, 15 Dec 2026 17:53:30 +0000",
+    "content": "",
+    "contentSnippet": "",
+    "guid": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "isoDate": "2026-12-15T17:53:30.000Z",
+    "source": "Google DeepMind",
+    "slug": "how-gemini-4-is-helping-scientists-accelerate-their-research"
+  },
+  {
+    "creator": "Manisha Krishnan",
+    "title": "(No AI) ‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+    "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+    "pubDate": "Tue, 15 Dec 2026 16:42:22 +0000",
+    "dc:creator": "Manisha Krishnan",
+    "content": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
+    "contentSnippet": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
+    "guid": "6b20208942643b1bdaa48aa3",
+    "categories": [
+      "The Big Story",
+      "AI Hub / Sector / Health care"
+    ],
+    "isoDate": "2026-12-15T16:42:22.000Z",
+    "source": "Wired AI",
+    "slug": "good-for-her-ro-s-ceo-says-mindy-kaling-should-get-paid-to-talk-about-glp-1s"
   },
   {
     "creator": "Reece Rogers",
-    "title": "(No AI) Google Takes on Meta’s Muse With Gemini Agent",
-    "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-    "pubDate": "Mon, 14 Dec 2026 17:01:57 +0000",
+    "title": "(No AI) Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+    "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+    "pubDate": "Tue, 15 Dec 2026 10:00:00 +0000",
     "dc:creator": "Reece Rogers",
-    "content": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-    "contentSnippet": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-    "guid": "6b2001264618bbb54e303802",
+    "content": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+    "contentSnippet": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+    "guid": "6b2000db18e017cf565ffad1",
     "categories": [
       "Gear",
-      "Gear / Gear News and Events"
+      "Gear / Gear News and Events",
+      "Gear / Products / Apps"
     ],
-    "isoDate": "2026-12-14T17:01:57.000Z",
+    "isoDate": "2026-12-15T10:00:00.000Z",
     "source": "Wired AI",
-    "slug": "google-takes-on-meta-s-muse-with-gemini-agent"
-  },
-  {
-    "creator": "Ej Dickson ",
-    "title": "(No AI) That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-    "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-    "pubDate": "Mon, 14 Dec 2026 12:00:00 +0000",
-    "dc:creator": "Ej Dickson ",
-    "content": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-    "contentSnippet": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-    "guid": "6af34e900564910d4f1b8d84",
-    "categories": [
-      "Culture",
-      "Culture / Digital Culture"
-    ],
-    "isoDate": "2026-12-14T12:00:00.000Z",
-    "source": "Wired AI",
-    "slug": "that-viral-anti-trump-ai-slop-account-is-run-by-an-antisemitic-merch-store"
+    "slug": "google-s-latest-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down"
   }
 ]
