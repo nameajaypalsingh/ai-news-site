@@ -1,31 +1,31 @@
 [
   {
-    "title": "(No AI) Google’s Lyria 4 lays out a song’s structure before generating it",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-    "pubDate": "2026-12-15T18:12:17.000Z",
+    "title": "(No AI) Gemini’s computer use is now free on Mac",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "pubDate": "2026-12-15T21:45:14.000Z",
     "author": "Stevie Bonifield",
-    "content": "![A screenshot of a promotional video for Google’s Lyria 4 model](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nLyria 4, the latest version of [Google's music-making AI](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/), will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song.\n\nThe expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google says you can use to \"extract, swap, or re-orchestrate instruments around vocals or melodies, or create covers that preserve exact vocals while repla …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)",
-    "contentSnippet": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song.\nThe expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google says you can use to \"extract, swap, or re-orchestrate instruments around vocals or melodies, or create covers that preserve exact vocals while repla …\nRead the full story at The Verge.",
-    "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing [&#8230;]",
-    "id": "https://www.theverge.com/?p=1056741",
-    "isoDate": "2026-12-15T18:12:17.000Z",
+    "content": "![An image of Gemini on macOS](https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,0,100,100)\n\nGoogle says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is [available for free](https://gemini.google/release-notes/) in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\"\n\n![A screenshot of an example computer use task running in the Gemini macOS app](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gemini-computer-use-mac-example-task.jpg?quality=90&strip=all&crop=14.998751831055,0,85.001248168945,100 \"A screenshot of an example computer use task running in the Gemini macOS app\")\n\nThe feature initially launched [last month](https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use) for AI Plus, Pro, and Ultra subscribers, but now it's available in English on personal Google accounts for users over 18 in the US, India, Japan, and Kor …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free)",
+    "contentSnippet": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\"\nThe feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it's available in English on personal Google accounts for users over 18 in the US, India, Japan, and Kor …\nRead the full story at The Verge.",
+    "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]",
+    "id": "https://www.theverge.com/?p=1057060",
+    "isoDate": "2026-12-15T21:45:14.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "google-s-lyria-4-lays-out-a-song-s-structure-before-generating-it"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "gemini-s-computer-use-is-now-free-on-mac"
   },
   {
-    "title": "(No AI) Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-    "pubDate": "2026-12-15T16:46:04.000Z",
-    "author": "Stevie Bonifield",
-    "content": "![An image of the Wikipedia logo on a blue and black background](https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nThe Wikimedia Foundation, the nonprofit that hosts Wikipedia, [said in a blog post](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/) that price hikes from the ongoing [shortage of RAM](https://www.theverge.com/news/839353/pc-ram-shortage-pricing-spike-news) and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs.\n\nIncreases in traffic from AI bots and scrapers are making the situation even worse:\n\n> \"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)",
-    "contentSnippet": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs.\nIncreases in traffic from AI bots and scrapers are making the situation even worse:\n\"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed …\n\nRead the full story at The Verge.",
-    "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its [&#8230;]",
-    "id": "https://www.theverge.com/?p=1056516",
-    "isoDate": "2026-12-15T16:46:04.000Z",
+    "title": "(No AI) The New York Times reaches AI licensing deal with Google",
+    "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "pubDate": "2026-12-15T21:09:49.000Z",
+    "author": "Emma Roth",
+    "content": "![The New York Times marquee.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0,0,100,100)\n\n_The New York Times_ has struck an AI content licensing deal with Google, [the publisher announced on Tuesday](https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/). Under the multiyear agreement, Google can train its AI models on the _NYT_'s articles, as well as include summaries and excerpts of them across its AI products, [according to _TheWrap_](https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/).\n\nThis marks the second AI licensing agreement for the _NYT_, which [reached an AI content and training deal with Amazon](https://www.theverge.com/news/676291/new-york-times-ai-deal-amazon) last year. It's also still involved in copyright lawsuits against [OpenAI, Microsoft](https://www.theverge.com/2023/12/27/24016212/new-york-times-openai-microsoft-lawsuit-copyright-infringement), [Perplexity](https://www.theverge.com/news/839006/new-york-times-perplexity-lawsuit-copyright), and [SpaceX](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright), claiming the companies' AI models produce \"verbatim\" copies of the _NYT_'s work.\n\nIn October, Google announced that its [News AI pilot pr …](https://www.theverge.com/news/841603/google-ai-mode-source-links-web-guide)\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)",
+    "contentSnippet": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.\nThis marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX, claiming the companies' AI models produce \"verbatim\" copies of the NYT's work.\nIn October, Google announced that its News AI pilot pr …\nRead the full story at The Verge.",
+    "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [&#8230;]",
+    "id": "https://www.theverge.com/?p=1056950",
+    "isoDate": "2026-12-15T21:09:49.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "wikimedia-says-its-hardware-costs-have-tripled-and-ai-bot-traffic-isn-t-helping"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "the-new-york-times-reaches-ai-licensing-deal-with-google"
   },
   {
     "title": "(No AI) The judgement bubble",
@@ -56,45 +56,6 @@
     "slug": "dynamic-weird-machine-programming"
   },
   {
-    "title": "(No AI) Lyria 4: Evolving music generation into co-production",
-    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "pubDate": "Tue, 15 Dec 2026 18:01:30 +0000",
-    "content": "",
-    "contentSnippet": "",
-    "guid": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "isoDate": "2026-12-15T18:01:30.000Z",
-    "source": "Google DeepMind",
-    "slug": "lyria-4-evolving-music-generation-into-co-production"
-  },
-  {
-    "title": "(No AI) How Gemini 4 is helping scientists accelerate their research",
-    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "pubDate": "Tue, 15 Dec 2026 17:53:30 +0000",
-    "content": "",
-    "contentSnippet": "",
-    "guid": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-    "isoDate": "2026-12-15T17:53:30.000Z",
-    "source": "Google DeepMind",
-    "slug": "how-gemini-4-is-helping-scientists-accelerate-their-research"
-  },
-  {
-    "creator": "Manisha Krishnan",
-    "title": "(No AI) ‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-    "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
-    "pubDate": "Tue, 15 Dec 2026 16:42:22 +0000",
-    "dc:creator": "Manisha Krishnan",
-    "content": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
-    "contentSnippet": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
-    "guid": "6b20208942643b1bdaa48aa3",
-    "categories": [
-      "The Big Story",
-      "AI Hub / Sector / Health care"
-    ],
-    "isoDate": "2026-12-15T16:42:22.000Z",
-    "source": "Wired AI",
-    "slug": "good-for-her-ro-s-ceo-says-mindy-kaling-should-get-paid-to-talk-about-glp-1s"
-  },
-  {
     "creator": "Reece Rogers",
     "title": "(No AI) Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
     "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
@@ -111,5 +72,22 @@
     "isoDate": "2026-12-15T10:00:00.000Z",
     "source": "Wired AI",
     "slug": "google-s-latest-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down"
+  },
+  {
+    "creator": "Reece Rogers",
+    "title": "(No AI) Google Takes on Meta’s Muse With Gemini Agent",
+    "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+    "pubDate": "Mon, 14 Dec 2026 17:01:57 +0000",
+    "dc:creator": "Reece Rogers",
+    "content": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+    "contentSnippet": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+    "guid": "6b2001264618bbb54e303802",
+    "categories": [
+      "Gear",
+      "Gear / Gear News and Events"
+    ],
+    "isoDate": "2026-12-14T17:01:57.000Z",
+    "source": "Wired AI",
+    "slug": "google-takes-on-meta-s-muse-with-gemini-agent"
   }
 ]
