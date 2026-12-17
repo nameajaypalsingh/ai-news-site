@@ -1,31 +1,45 @@
 [
   {
-    "title": "(No AI) Who’s responsible for what an AI agent does with your money? No one’s sure",
-    "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-    "pubDate": "2026-12-17T13:30:00.000Z",
-    "author": "Mia Sato",
-    "content": "![Robot with shopping cart and background graphic of dollar signs.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nOver the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all [warned](https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/) their customers: If you give an AI agent access to your account, don't come crying to us.\n\nAs users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates …\n\n[Read the full story at The Verge.](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)",
-    "contentSnippet": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.\nAs users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates  …\nRead the full story at The Verge.",
-    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
-    "id": "https://www.theverge.com/?p=1057810",
-    "isoDate": "2026-12-17T13:30:00.000Z",
+    "title": "(No AI) People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "pubDate": "2026-12-17T18:53:08.000Z",
+    "author": "Robert Hart",
+    "content": "![Screenshot of viral clip of AI allegedly reading lips](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100)\n\nFrom guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe.\n\nJust days after the [release](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) of GPT-6.3 Astra, people have claimed to ask the model to [decipher](https://x.com/Haylesdefi/status/2133069192731791568) viral mid-game [arguments](https://x.com/Its_lakshya_ai/status/2132681247487074457) between couples at [Indiana Pacers](https://www.nytimes.com/athletic/7192244/2026/04/13/inside-the-nba-pacers-fan-viral-couple-shaq/) and [Georgia Tech](https://www.theguardian.com/us-news/2026/nov/24/georgia-tech-football-couple-arguing-espn) games, [eavesdrop](https://x.com/SaraDiscovers/status/2133480363389534293) on a conversation between Donald Trump and Jeffrey Epstein, [guess passwords](https://x.com/Intelligence_ai/status/2132995321836052915?s=20) from obscured video footage, and work out what people are [ty …](https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/)\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)",
+    "contentSnippet": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe.\nJust days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured video footage, and work out what people are ty …\nRead the full story at The Verge.",
+    "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
+    "id": "https://www.theverge.com/?p=1058449",
+    "isoDate": "2026-12-17T18:53:08.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "who-s-responsible-for-what-an-ai-agent-does-with-your-money-no-one-s-sure"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "people-are-going-viral-turning-gpt-6-3-astra-into-a-surveillance-machine"
   },
   {
-    "title": "(No AI) You can talk to Muse on Meta’s AI smart glasses now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-    "pubDate": "2026-12-16T18:30:00.000Z",
+    "title": "(No AI) You can use Claude to dictate text in other apps and websites now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "pubDate": "2026-12-17T18:12:25.000Z",
     "author": "Stevie Bonifield",
-    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nMeta is starting to roll out Muse on its AI smart glasses in the US [as a beta feature](https://www.meta.com/help/ai-glasses/1391796469223757/) that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone.\n\nMeta says the beta is \"starting with a focused set of expe …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)",
-    "contentSnippet": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone.\nMeta says the beta is \"starting with a focused set of expe …\nRead the full story at The Verge.",
-    "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]",
-    "id": "https://www.theverge.com/?p=1057612",
-    "isoDate": "2026-12-16T18:30:00.000Z",
+    "content": "![A promotional screenshot for Claude’s quick write feature](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nA new [quick write beta feature](https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop) in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in \"almost any\" other app or website, except for terminals or password fields …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation)",
+    "contentSnippet": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in \"almost any\" other app or website, except for terminals or password fields …\nRead the full story at The Verge.",
+    "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]",
+    "id": "https://www.theverge.com/?p=1058421",
+    "isoDate": "2026-12-17T18:12:25.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "you-can-talk-to-muse-on-meta-s-ai-smart-glasses-now"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "you-can-use-claude-to-dictate-text-in-other-apps-and-websites-now"
+  },
+  {
+    "title": "(No AI) Global post-election report",
+    "link": "https://openai.com/index/global-post-election-report",
+    "pubDate": "Thu, 17 Dec 2026 17:00:00 GMT",
+    "content": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "contentSnippet": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "guid": "https://openai.com/index/global-post-election-report",
+    "categories": [
+      "Global Affairs"
+    ],
+    "isoDate": "2026-12-17T17:00:00.000Z",
+    "source": "OpenAI",
+    "slug": "global-post-election-report"
   },
   {
     "title": "(No AI) PerfectTed is making AI everyone’s advantage",
@@ -37,17 +51,6 @@
     "isoDate": "2026-12-17T00:00:00.000Z",
     "source": "OpenAI",
     "slug": "perfectted-is-making-ai-everyone-s-advantage"
-  },
-  {
-    "title": "(No AI) How Deutsche Telekom turns conversation into connection",
-    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
-    "content": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-    "contentSnippet": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-    "guid": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "isoDate": "2026-12-16T00:00:00.000Z",
-    "source": "OpenAI",
-    "slug": "how-deutsche-telekom-turns-conversation-into-connection"
   },
   {
     "title": "(No AI) Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -72,35 +75,37 @@
     "slug": "advancing-frontier-cyber-defense-with-gemini-titanium"
   },
   {
-    "title": "(No AI) Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-    "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-    "pubDate": "Thu, 17 Dec 2026 11:45:00 +0000",
-    "content": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
-    "contentSnippet": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
-    "guid": "6b0edd19a9489647f7089ade",
+    "creator": "Joel Khalili",
+    "title": "(No AI) Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+    "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+    "pubDate": "Thu, 17 Dec 2026 18:42:51 +0000",
+    "dc:creator": "Joel Khalili",
+    "content": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+    "contentSnippet": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+    "guid": "6b23f11c2046b3c966f62de3",
     "categories": [
-      "Culture",
-      "Culture / Digital Culture"
+      "Business",
+      "Business / Artificial Intelligence"
     ],
-    "isoDate": "2026-12-17T11:45:00.000Z",
+    "isoDate": "2026-12-17T18:42:51.000Z",
     "source": "Wired AI",
-    "slug": "meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks"
+    "slug": "mistral-thinks-its-new-open-weight-ai-models-are-cheap-enough-to-leapfrog-china-s"
   },
   {
-    "creator": "Jason Parham",
-    "title": "(No AI) These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
-    "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-    "pubDate": "Thu, 17 Dec 2026 10:00:00 +0000",
-    "dc:creator": "Jason Parham",
-    "content": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-    "contentSnippet": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-    "guid": "6b202fceeb28ddbf2f9a6e94",
+    "creator": "Will Knight",
+    "title": "(No AI) AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+    "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+    "pubDate": "Thu, 17 Dec 2026 18:16:09 +0000",
+    "dc:creator": "Will Knight",
+    "content": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+    "contentSnippet": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+    "guid": "6b217af4605ecd133a96b5ba",
     "categories": [
-      "Culture",
-      "Culture / Digital Culture"
+      "Business",
+      "Business / Artificial Intelligence"
     ],
-    "isoDate": "2026-12-17T10:00:00.000Z",
+    "isoDate": "2026-12-17T18:16:09.000Z",
     "source": "Wired AI",
-    "slug": "these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts"
+    "slug": "ai-insiders-want-to-audit-frontier-labs-using-you-guessed-it-more-ai"
   }
 ]
