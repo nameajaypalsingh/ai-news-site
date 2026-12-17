@@ -1,5 +1,19 @@
 [
   {
+    "title": "(No AI) Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "pubDate": "2026-12-17T13:30:00.000Z",
+    "author": "Mia Sato",
+    "content": "![Robot with shopping cart and background graphic of dollar signs.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nOver the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all [warned](https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/) their customers: If you give an AI agent access to your account, don't come crying to us.\n\nAs users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates …\n\n[Read the full story at The Verge.](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)",
+    "contentSnippet": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.\nAs users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates  …\nRead the full story at The Verge.",
+    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
+    "id": "https://www.theverge.com/?p=1057810",
+    "isoDate": "2026-12-17T13:30:00.000Z",
+    "source": "The Verge AI",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "who-s-responsible-for-what-an-ai-agent-does-with-your-money-no-one-s-sure"
+  },
+  {
     "title": "(No AI) You can talk to Muse on Meta’s AI smart glasses now",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
     "pubDate": "2026-12-16T18:30:00.000Z",
@@ -14,18 +28,15 @@
     "slug": "you-can-talk-to-muse-on-meta-s-ai-smart-glasses-now"
   },
   {
-    "title": "(No AI) Google scraps plan to force schools to allow AI summaries to use search",
-    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-    "pubDate": "2026-12-16T18:20:59.000Z",
-    "author": "Lauren Feiner",
-    "content": "![laptop with an apple on a stack of books](https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nGoogle has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).\n\nOn Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a [blog post](https://blog.google/products-and-platforms/products/education/ai-products-controls/) that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts.\n\n> Google will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\"\n\nAs par …\n\n[Read the full story at The Verge.](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc)",
-    "contentSnippet": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).\nOn Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts.\n\nGoogle will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\"\n\nAs par …\nRead the full story at The Verge.",
-    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
-    "id": "https://www.theverge.com/?p=1057620",
-    "isoDate": "2026-12-16T18:20:59.000Z",
-    "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "google-scraps-plan-to-force-schools-to-allow-ai-summaries-to-use-search"
+    "title": "(No AI) PerfectTed is making AI everyone’s advantage",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "content": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "contentSnippet": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "guid": "https://openai.com/business/customer-stories/perfectted",
+    "isoDate": "2026-12-17T00:00:00.000Z",
+    "source": "OpenAI",
+    "slug": "perfectted-is-making-ai-everyone-s-advantage"
   },
   {
     "title": "(No AI) How Deutsche Telekom turns conversation into connection",
@@ -39,49 +50,57 @@
     "slug": "how-deutsche-telekom-turns-conversation-into-connection"
   },
   {
-    "title": "(No AI) How Brex is testing Daybreak to speed up security reviews",
-    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
-    "content": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-    "contentSnippet": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-    "guid": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "isoDate": "2026-12-16T00:00:00.000Z",
-    "source": "OpenAI",
-    "slug": "how-brex-is-testing-daybreak-to-speed-up-security-reviews"
+    "title": "(No AI) Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "pubDate": "Wed, 16 Dec 2026 20:03:38 +0000",
+    "content": "",
+    "contentSnippet": "",
+    "guid": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "isoDate": "2026-12-16T20:03:38.000Z",
+    "source": "Google DeepMind",
+    "slug": "pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live-duplex-1"
   },
   {
-    "creator": "Will Knight",
-    "title": "(No AI) My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-    "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-    "pubDate": "Wed, 16 Dec 2026 20:45:00 +0000",
-    "dc:creator": "Will Knight",
-    "content": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-    "contentSnippet": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-    "guid": "6b204a1904502a379de2c46a",
-    "categories": [
-      "Business",
-      "Business / Artificial Intelligence"
-    ],
-    "isoDate": "2026-12-16T20:45:00.000Z",
-    "source": "Wired AI",
-    "slug": "my-ai-agents-are-starting-to-anticipate-my-needs-and-i-m-scared"
+    "title": "(No AI) Advancing frontier cyber defense with Gemini Titanium",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "pubDate": "Wed, 16 Dec 2026 16:00:35 +0000",
+    "content": "",
+    "contentSnippet": "",
+    "guid": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "isoDate": "2026-12-16T16:00:35.000Z",
+    "source": "Google DeepMind",
+    "slug": "advancing-frontier-cyber-defense-with-gemini-titanium"
   },
   {
-    "creator": "Paresh Dave",
-    "title": "(No AI) Meta’s Big Data Center Push Is Off to a Rocky Start",
-    "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-    "pubDate": "Wed, 16 Dec 2026 11:45:00 +0000",
-    "dc:creator": "Paresh Dave",
-    "content": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
-    "contentSnippet": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
-    "guid": "6b107b41d43386ec85df752c",
+    "title": "(No AI) Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+    "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+    "pubDate": "Thu, 17 Dec 2026 11:45:00 +0000",
+    "content": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+    "contentSnippet": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+    "guid": "6b0edd19a9489647f7089ade",
     "categories": [
-      "Business",
-      "Business / Artificial Intelligence",
-      "Business / Big Tech"
+      "Culture",
+      "Culture / Digital Culture"
     ],
-    "isoDate": "2026-12-16T11:45:00.000Z",
+    "isoDate": "2026-12-17T11:45:00.000Z",
     "source": "Wired AI",
-    "slug": "meta-s-big-data-center-push-is-off-to-a-rocky-start"
+    "slug": "meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks"
+  },
+  {
+    "creator": "Jason Parham",
+    "title": "(No AI) These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+    "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+    "pubDate": "Thu, 17 Dec 2026 10:00:00 +0000",
+    "dc:creator": "Jason Parham",
+    "content": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+    "contentSnippet": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+    "guid": "6b202fceeb28ddbf2f9a6e94",
+    "categories": [
+      "Culture",
+      "Culture / Digital Culture"
+    ],
+    "isoDate": "2026-12-17T10:00:00.000Z",
+    "source": "Wired AI",
+    "slug": "these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts"
   }
 ]
