@@ -28,29 +28,32 @@
     "slug": "meta-s-massive-ai-data-center-is-putting-congress-new-permitting-law-to-the-test"
   },
   {
-    "title": "(No AI) Global post-election report",
-    "link": "https://openai.com/index/global-post-election-report",
-    "pubDate": "Thu, 17 Dec 2026 17:00:00 GMT",
-    "content": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-    "contentSnippet": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-    "guid": "https://openai.com/index/global-post-election-report",
+    "title": "(No AI) Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "pubDate": "Fri, 18 Dec 2026 11:30:00 GMT",
+    "content": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "contentSnippet": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "guid": "https://openai.com/index/human-oversight-of-ai-research",
     "categories": [
-      "Global Affairs"
+      "Research"
     ],
-    "isoDate": "2026-12-17T17:00:00.000Z",
+    "isoDate": "2026-12-18T11:30:00.000Z",
     "source": "OpenAI",
-    "slug": "global-post-election-report"
+    "slug": "staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-research"
   },
   {
-    "title": "(No AI) PerfectTed is making AI everyone’s advantage",
-    "link": "https://openai.com/business/customer-stories/perfectted",
-    "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
-    "content": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "contentSnippet": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "guid": "https://openai.com/business/customer-stories/perfectted",
-    "isoDate": "2026-12-17T00:00:00.000Z",
+    "title": "(No AI) How we built Intelligent UI in ChatGPT",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "content": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "contentSnippet": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "guid": "https://openai.com/index/how-we-built-intelligent-ui",
+    "categories": [
+      "Engineering"
+    ],
+    "isoDate": "2026-12-18T08:00:00.000Z",
     "source": "OpenAI",
-    "slug": "perfectted-is-making-ai-everyone-s-advantage"
+    "slug": "how-we-built-intelligent-ui-in-chatgpt"
   },
   {
     "title": "(No AI) Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -75,6 +78,23 @@
     "slug": "advancing-frontier-cyber-defense-with-gemini-titanium"
   },
   {
+    "creator": "Lauren Goode",
+    "title": "(No AI) A Kill Switch for AI Chips Is a Security Nightmare",
+    "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "dc:creator": "Lauren Goode",
+    "content": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "contentSnippet": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "guid": "6b246ebacff1092349096c8f",
+    "categories": [
+      "Business",
+      "Business / Tech Culture"
+    ],
+    "isoDate": "2026-12-18T16:00:00.000Z",
+    "source": "Wired AI",
+    "slug": "a-kill-switch-for-ai-chips-is-a-security-nightmare"
+  },
+  {
     "creator": "Miles Klee",
     "title": "(No AI) Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
     "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
@@ -90,22 +110,5 @@
     "isoDate": "2026-12-18T12:00:00.000Z",
     "source": "Wired AI",
     "slug": "duolingo-went-ai-first-some-power-users-are-rage-quitting"
-  },
-  {
-    "creator": "WIRED Staff",
-    "title": "(No AI) 20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-    "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-    "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
-    "dc:creator": "WIRED Staff",
-    "content": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-    "contentSnippet": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-    "guid": "6b0dfa4adfab7708b43a466b",
-    "categories": [
-      "Culture",
-      "Culture / Books"
-    ],
-    "isoDate": "2026-12-18T11:00:00.000Z",
-    "source": "Wired AI",
-    "slug": "20-best-books-about-technology-ai-and-sci-fi-picked-by-wired-editors"
   }
 ]
