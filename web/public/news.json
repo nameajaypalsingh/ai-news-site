@@ -1,5 +1,19 @@
 [
   {
+    "title": "(No AI) Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "pubDate": "2026-12-18T13:00:03.000Z",
+    "author": "Robert Hart",
+    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nAnthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.\n\nIn a [blog post](https://www.anthropic.com/conjectures) published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)",
+    "contentSnippet": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.\nIn a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of  …\nRead the full story at The Verge.",
+    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
+    "id": "https://www.theverge.com/?p=1059029",
+    "isoDate": "2026-12-18T13:00:03.000Z",
+    "source": "The Verge AI",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "anthropic-wants-scientists-to-test-claude-s-thousands-of-biology-discoveries"
+  },
+  {
     "title": "(No AI) Meta’s massive AI data center is putting Congress’ new permitting law to the test",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
     "pubDate": "2026-12-18T02:01:55.000Z",
@@ -12,20 +26,6 @@
     "source": "The Verge AI",
     "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "slug": "meta-s-massive-ai-data-center-is-putting-congress-new-permitting-law-to-the-test"
-  },
-  {
-    "title": "(No AI) Congress found a guy they’re madder at than Jensen Huang",
-    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "pubDate": "2026-12-17T21:56:23.000Z",
-    "author": "Lauren Feiner",
-    "content": "![Commerce Secretary Howard Lutnick](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nCommerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with [\"LFG\" energy](https://x.com/howardlutnick/status/2128254757085057301). But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet.\n\nLutnick is a key source of information in the massive security scandal involving [Nvidia CEO Jensen Huang](https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing), who admitted to an affair with Alice Huang (no relation), a woman suspect …\n\n[Read the full story at The Verge.](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)",
-    "contentSnippet": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet.\nLutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang, who admitted to an affair with Alice Huang (no relation), a woman suspect …\nRead the full story at The Verge.",
-    "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, [&#8230;]",
-    "id": "https://www.theverge.com/?p=1058656",
-    "isoDate": "2026-12-17T21:56:23.000Z",
-    "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "congress-found-a-guy-they-re-madder-at-than-jensen-huang"
   },
   {
     "title": "(No AI) Global post-election report",
@@ -75,37 +75,37 @@
     "slug": "advancing-frontier-cyber-defense-with-gemini-titanium"
   },
   {
-    "creator": "Brian Barrett, Zoë Schiffer, Leah Feiger",
-    "title": "(No AI) Why Do Feds Care About AI Researchers’ Sex Lives?",
-    "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-    "pubDate": "Thu, 17 Dec 2026 21:19:42 +0000",
-    "dc:creator": "Brian Barrett, Zoë Schiffer, Leah Feiger",
-    "content": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-    "contentSnippet": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-    "guid": "6b22fed8c11f5d256e0d82cf",
+    "creator": "Miles Klee",
+    "title": "(No AI) Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+    "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+    "pubDate": "Fri, 18 Dec 2026 12:00:00 +0000",
+    "dc:creator": "Miles Klee",
+    "content": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+    "contentSnippet": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+    "guid": "6b2030428a6c569821c441ef",
     "categories": [
-      "Business",
-      "Business / Artificial Intelligence"
+      "Culture",
+      "Culture / Digital Culture"
     ],
-    "isoDate": "2026-12-17T21:19:42.000Z",
+    "isoDate": "2026-12-18T12:00:00.000Z",
     "source": "Wired AI",
-    "slug": "why-do-feds-care-about-ai-researchers-sex-lives"
+    "slug": "duolingo-went-ai-first-some-power-users-are-rage-quitting"
   },
   {
-    "creator": "Joel Khalili",
-    "title": "(No AI) Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-    "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-    "pubDate": "Thu, 17 Dec 2026 18:42:51 +0000",
-    "dc:creator": "Joel Khalili",
-    "content": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-    "contentSnippet": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-    "guid": "6b23f11c2046b3c966f62de3",
+    "creator": "WIRED Staff",
+    "title": "(No AI) 20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+    "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+    "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
+    "dc:creator": "WIRED Staff",
+    "content": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+    "contentSnippet": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+    "guid": "6b0dfa4adfab7708b43a466b",
     "categories": [
-      "Business",
-      "Business / Artificial Intelligence"
+      "Culture",
+      "Culture / Books"
     ],
-    "isoDate": "2026-12-17T18:42:51.000Z",
+    "isoDate": "2026-12-18T11:00:00.000Z",
     "source": "Wired AI",
-    "slug": "mistral-thinks-its-new-open-weight-ai-models-are-cheap-enough-to-leapfrog-china-s"
+    "slug": "20-best-books-about-technology-ai-and-sci-fi-picked-by-wired-editors"
   }
 ]
