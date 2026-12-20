@@ -1,5 +1,19 @@
 [
   {
+    "title": "(No AI) OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "pubDate": "2026-12-20T11:59:15.000Z",
+    "author": "Robert Hart",
+    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\n\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a [growing series of groundbreaking AI achievements](https://www.theverge.com/ai-artificial-intelligence/1004933/ai-math-openai-breakthrough-solution) that has rapidly upended the field and left mathematicians struggling to keep up.\n\nIn a [casually worded X post](https://x.com/danintheory/status/2134458685774876774?s=20), OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its [online repository of mathematics results](https://github.com/openai/math/blob/main/history.md#december-19-2026), claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)",
+    "contentSnippet": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\t\n\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.\nIn a casually worded X post, OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results, claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s …\nRead the full story at The Verge.",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+    "id": "https://www.theverge.com/?p=1059950",
+    "isoDate": "2026-12-20T11:59:15.000Z",
+    "source": "The Verge AI",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "openai-claims-to-have-solved-another-prestigious-millennium-prize-problem-in-mathematics"
+  },
+  {
     "title": "(No AI) The year AI got better, and the backlash got worse",
     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
     "pubDate": "2026-12-19T15:00:00.000Z",
@@ -12,20 +26,6 @@
     "source": "The Verge AI",
     "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "slug": "the-year-ai-got-better-and-the-backlash-got-worse"
-  },
-  {
-    "title": "(No AI) Of course AI can’t make GTA VI",
-    "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "pubDate": "2026-12-19T14:00:00.000Z",
-    "author": "Andrew Webster",
-    "content": "![A screenshot from GTA 6 depicting a couple standing in an empty farm amid burning wreckage.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nThe biggest and most influential piece of culture from this year is notable in large part because it was made by people. [_Grand Theft Auto VI_](https://www.theverge.com/games/1035801/grand-theft-auto-6-review), which had [the biggest launch of any video game ever in the US](https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us), is a huge technical achievement, but also one filled with [carefully crafted details](https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee) that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to …\n\n[Read the full story at The Verge.](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)",
-    "contentSnippet": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to  …\nRead the full story at The Verge.",
-    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
-    "id": "https://www.theverge.com/?p=1059453",
-    "isoDate": "2026-12-19T14:00:00.000Z",
-    "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "of-course-ai-can-t-make-gta-vi"
   },
   {
     "title": "(No AI) Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -78,6 +78,23 @@
     "slug": "advancing-frontier-cyber-defense-with-gemini-titanium"
   },
   {
+    "creator": "Reece Rogers",
+    "title": "(No AI) I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+    "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "pubDate": "Sun, 20 Dec 2026 10:30:00 +0000",
+    "dc:creator": "Reece Rogers",
+    "content": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+    "contentSnippet": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+    "guid": "6b205602ae0255a5503b73be",
+    "categories": [
+      "Gear",
+      "Gear / Gear News and Events"
+    ],
+    "isoDate": "2026-12-20T10:30:00.000Z",
+    "source": "Wired AI",
+    "slug": "i-let-openai-s-skydive-loose-on-my-iphone-and-i-could-barely-keep-up"
+  },
+  {
     "creator": "Lily Hay Newman, Matt Burgess",
     "title": "(No AI) Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
     "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
@@ -92,23 +109,5 @@
     "isoDate": "2026-12-19T13:00:00.000Z",
     "source": "Wired AI",
     "slug": "celebrities-aren-t-the-worst-part-of-the-border-control-data-exposures"
-  },
-  {
-    "creator": "Jonathan Bratten",
-    "title": "(No AI) The ‘Dune’ Universe Hates AI Weapons. We All Should",
-    "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-    "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
-    "dc:creator": "Jonathan Bratten",
-    "content": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-    "contentSnippet": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-    "guid": "6b184de7af77bb7d0538c6a9",
-    "categories": [
-      "Culture",
-      "Culture / Movies",
-      "Culture / Books"
-    ],
-    "isoDate": "2026-12-19T11:00:00.000Z",
-    "source": "Wired AI",
-    "slug": "the-dune-universe-hates-ai-weapons-we-all-should"
   }
 ]
