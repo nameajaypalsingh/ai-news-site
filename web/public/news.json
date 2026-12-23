@@ -1,59 +1,59 @@
 [
   {
-    "title": "(No AI) Google admits AI search is making ‘far fewer people’ visit websites",
-    "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-    "pubDate": "2026-12-22T13:27:18.000Z",
-    "author": "Jess Weatherbed",
-    "content": "![Vector illustration of the Google logo.](https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nGoogle has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by [_Search Engine Roundtable_](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html), Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\n\nHere's what it said:\n\n> For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)",
-    "contentSnippet": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\nHere's what it said:\nFor twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu …\n\nRead the full story at The Verge.",
-    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
-    "id": "https://www.theverge.com/?p=1060907",
-    "isoDate": "2026-12-22T13:27:18.000Z",
+    "title": "(No AI) Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "pubDate": "2026-12-22T22:54:35.000Z",
+    "author": "Stevie Bonifield",
+    "content": "![A screenshot of a draft Verge post in Google Docs with an AI-generated Grammarly comment using Nilay Patel’s name](https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nGrammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to [settle a lawsuit](https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html) over its \"Expert Review\" AI feature that [used the names of _Verge_ staff members](https://www.theverge.com/ai-artificial-intelligence/890921/grammarly-ai-expert-reviews) and other experts without permission. Journalist Julia Angwin [filed the class-action lawsuit](https://www.theverge.com/ai-artificial-intelligence/893451/grammarly-ai-lawsuit-julia-angwin) earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly [disabled Expert Review](https://www.theverge.com/ai-artificial-intelligence/893270/grammarly-ai-expert-review-disabled) in March, following _The Verge_'s reporting.\n\nSuperhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to _The Verge_, saying:\n\n> \"We've agree …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement)",
+    "contentSnippet": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge's reporting.\nSuperhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge, saying: \n\"We've agree …\n\nRead the full story at The Verge.",
+    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+    "id": "https://www.theverge.com/?p=1061790",
+    "isoDate": "2026-12-22T22:54:35.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "google-admits-ai-search-is-making-far-fewer-people-visit-websites"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature"
   },
   {
-    "title": "(No AI) Meta Muses can now talk to each other",
-    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-    "pubDate": "2026-12-22T10:41:22.000Z",
-    "author": "Jess Weatherbed",
-    "content": "![Two Meta Muse agents interacting with each other.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nMeta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced [Muse Network](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/) lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks.\n\nSome of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthday parties and vacations between close friends that take all the participan …\n\n[Read the full story at The Verge.](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces)",
-    "contentSnippet": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks.\nSome of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthday parties and vacations between close friends that take all the participan …\nRead the full story at The Verge.",
-    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
-    "id": "https://www.theverge.com/?p=1060822",
-    "isoDate": "2026-12-22T10:41:22.000Z",
+    "title": "(No AI) Mathematicians challenge OpenAI to show its receipts",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "pubDate": "2026-12-22T19:43:10.000Z",
+    "author": "Robert Hart",
+    "content": "![A math notebook with a flaming hole in the middle of it.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the [latest](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem?googsrc=ai-uk) field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves.\n\nNow, exasperated mathemati …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize)",
+    "contentSnippet": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves.\nNow, exasperated mathemati …\nRead the full story at The Verge.",
+    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
+    "id": "https://www.theverge.com/?p=1061344",
+    "isoDate": "2026-12-22T19:43:10.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "meta-muses-can-now-talk-to-each-other"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "mathematicians-challenge-openai-to-show-its-receipts"
   },
   {
-    "title": "(No AI) Opening an OpenAI Office in Canada",
-    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "pubDate": "Tue, 22 Dec 2026 00:00:00 GMT",
-    "content": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-    "contentSnippet": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-    "guid": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "title": "(No AI) The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "content": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "contentSnippet": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "guid": "https://openai.com/index/chatgpt-financial-services-updates",
     "categories": [
-      "Company"
+      "Product"
     ],
-    "isoDate": "2026-12-22T00:00:00.000Z",
+    "isoDate": "2026-12-22T19:00:00.000Z",
     "source": "OpenAI",
-    "slug": "opening-an-openai-office-in-canada"
+    "slug": "the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra"
   },
   {
-    "title": "(No AI) Introducing OpenAI Voyager",
-    "link": "https://openai.com/index/voyager",
-    "pubDate": "Mon, 21 Dec 2026 14:00:00 GMT",
-    "content": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-    "contentSnippet": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-    "guid": "https://openai.com/index/voyager",
+    "title": "(No AI) An update on OpenAI’s approach to safety cases",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "pubDate": "Tue, 22 Dec 2026 12:00:00 GMT",
+    "content": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "contentSnippet": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "guid": "https://openai.com/index/openai-safety-cases-update",
     "categories": [
-      "Release"
+      "Safety and Alignment"
     ],
-    "isoDate": "2026-12-21T14:00:00.000Z",
+    "isoDate": "2026-12-22T12:00:00.000Z",
     "source": "OpenAI",
-    "slug": "introducing-openai-voyager"
+    "slug": "an-update-on-openai-s-approach-to-safety-cases"
   },
   {
     "title": "(No AI) Bringing real-time security oversight to AI agents",
