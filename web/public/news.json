@@ -1,5 +1,19 @@
 [
   {
+    "title": "(No AI) This $99 phone has a vibe-codable OS",
+    "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "pubDate": "2026-12-23T10:39:56.000Z",
+    "author": "Jess Weatherbed",
+    "content": "![The Violet Phone being held up by a robot hand](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nUsing AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The [$99 Violet Phone](https://tellviolet.com/) from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel. You can tinker with that operating system, alongside building your own apps from scratch.\n\nThat's something you'll want to do with this phone, because it only comes with six apps installed: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music, and Settings. That means you'll need …\n\n[Read the full story at The Verge.](https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os)",
+    "contentSnippet": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel. You can tinker with that operating system, alongside building your own apps from scratch.\nThat's something you'll want to do with this phone, because it only comes with six apps installed: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music, and Settings. That means you'll need …\nRead the full story at The Verge.",
+    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [&#8230;]",
+    "id": "https://www.theverge.com/?p=1061905",
+    "isoDate": "2026-12-23T10:39:56.000Z",
+    "source": "The Verge AI",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "this-99-phone-has-a-vibe-codable-os"
+  },
+  {
     "title": "(No AI) Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
     "pubDate": "2026-12-22T22:54:35.000Z",
@@ -12,20 +26,6 @@
     "source": "The Verge AI",
     "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "slug": "grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature"
-  },
-  {
-    "title": "(No AI) Mathematicians challenge OpenAI to show its receipts",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-    "pubDate": "2026-12-22T19:43:10.000Z",
-    "author": "Robert Hart",
-    "content": "![A math notebook with a flaming hole in the middle of it.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nOpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the [latest](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem?googsrc=ai-uk) field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves.\n\nNow, exasperated mathemati …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize)",
-    "contentSnippet": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves.\nNow, exasperated mathemati …\nRead the full story at The Verge.",
-    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
-    "id": "https://www.theverge.com/?p=1061344",
-    "isoDate": "2026-12-22T19:43:10.000Z",
-    "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "mathematicians-challenge-openai-to-show-its-receipts"
   },
   {
     "title": "(No AI) The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -78,37 +78,38 @@
     "slug": "pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live-duplex-1"
   },
   {
-    "creator": "Lily Hay Newman",
-    "title": "(No AI) There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-    "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-    "pubDate": "Tue, 22 Dec 2026 18:00:43 +0000",
-    "dc:creator": "Lily Hay Newman",
-    "content": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-    "contentSnippet": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-    "guid": "6b256733d011319caec61ee3",
+    "creator": "Amiee Flynn-Curran",
+    "title": "(No AI) A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+    "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "pubDate": "Wed, 23 Dec 2026 10:30:00 +0000",
+    "dc:creator": "Amiee Flynn-Curran",
+    "content": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+    "contentSnippet": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+    "guid": "6b256a99de91bf915b2366ae",
     "categories": [
-      "Security",
-      "Security / Cyberattacks and Hacks"
+      "Science",
+      "Business",
+      "Business / Artificial Intelligence"
     ],
-    "isoDate": "2026-12-22T18:00:43.000Z",
+    "isoDate": "2026-12-23T10:30:00.000Z",
     "source": "Wired AI",
-    "slug": "there-s-good-news-and-bad-news-in-anthropic-s-new-open-source-patch-report"
+    "slug": "a-former-student-tricked-me-for-a-new-york-times-story-about-ai-he-missed-the-point"
   },
   {
-    "creator": "Angela Watercutter",
-    "title": "(No AI) Audiences Don’t Want AI. Hollywood Should Listen to Them",
-    "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-    "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
-    "dc:creator": "Angela Watercutter",
-    "content": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-    "contentSnippet": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-    "guid": "6b1af789c334233a99274305",
+    "creator": "Isabella Ward",
+    "title": "(No AI) Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+    "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+    "pubDate": "Wed, 23 Dec 2026 07:00:00 +0000",
+    "dc:creator": "Isabella Ward",
+    "content": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+    "contentSnippet": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+    "guid": "6b23b674937e836bbabb557b",
     "categories": [
-      "Culture",
-      "Culture / Movies"
+      "Security",
+      "Security / National Security"
     ],
-    "isoDate": "2026-12-22T11:00:00.000Z",
+    "isoDate": "2026-12-23T07:00:00.000Z",
     "source": "Wired AI",
-    "slug": "audiences-don-t-want-ai-hollywood-should-listen-to-them"
+    "slug": "meet-the-eu-s-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place"
   }
 ]
