@@ -1,31 +1,31 @@
 [
   {
-    "title": "(No AI) Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "pubDate": "2026-12-23T16:07:21.000Z",
-    "author": "Emma Roth",
-    "content": "![Anthropic logo on an orange and grey background.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nAnthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to [a new](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) pair [of reports](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier [by _Reuters_](https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/) and the [BBC](https://www.bbc.com/news/articles/cq622mjrxxrdo).\n\nMETR's assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic's systems. The organization analyzed a swath of internal data - includi …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)",
-    "contentSnippet": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC.\nMETR's assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic's systems. The organization analyzed a swath of internal data - includi …\nRead the full story at The Verge.",
-    "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
-    "id": "https://www.theverge.com/?p=1062107",
-    "isoDate": "2026-12-23T16:07:21.000Z",
+    "title": "(No AI) Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "pubDate": "2026-12-24T13:08:03.000Z",
+    "author": "Dominic Preston",
+    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nAn unredacted filing in the copyright lawsuit between _Entrepreneur_ magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"\n\nA variety of Meta employees are quoted across [the filing](https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/), which was [analyzed by Jason Kint.](https://bsky.app/profile/kint.bsky.social) One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"\\[w\\]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\"\n\n_Entrepreneur_ alleges that Meta …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)",
+    "contentSnippet": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"\nA variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\"\nEntrepreneur alleges that Meta …\nRead the full story at The Verge.",
+    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
+    "id": "https://www.theverge.com/?p=1062683",
+    "isoDate": "2026-12-24T13:08:03.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "anthropic-s-ai-models-could-get-better-at-evading-oversight-safety-researchers-warn"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "meta-employees-knew-ai-answers-might-drive-traffic-away-from-publishers"
   },
   {
-    "title": "(No AI) Claude is refusing to do a ton of math now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "pubDate": "2026-12-23T15:13:22.000Z",
-    "author": "Robert Hart",
-    "content": "![](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nOn Monday, Anthropic [released](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has [blocked Claude from helping](https://www.theverge.com/ai-artificial-intelligence/1060071/anthropics-latest-safeguards-block-claude-from-helping-pre-train-new-ai-models) pretrain new AI models and implemented what it describes as \"conservative\" safeguards in potentially risky fields like biology and mathematics. The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption that helps keep the internet secure.\n\n> \"This renders Opus 5.6 useless for m …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now)",
-    "contentSnippet": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards in potentially risky fields like biology and mathematics. The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption that helps keep the internet secure.\n\n\"This renders Opus 5.6 useless for m …\n\nRead the full story at The Verge.",
-    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
-    "id": "https://www.theverge.com/?p=1061986",
-    "isoDate": "2026-12-23T15:13:22.000Z",
+    "title": "(No AI) The night sky is not your server farm",
+    "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "pubDate": "2026-12-24T12:00:00.000Z",
+    "author": "Georgina Torbet",
+    "content": "![Art of a data center superimposed on an outer space background.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nEveryone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\n\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\n\nThat's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program.\n\nThe FCC seems to have fully drunk the orbital data center Kool-Aid, [promising](https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-0) that the plan will \"bring the human race closer to a Kardashev II civilizati …\n\n[Read the full story at The Verge.](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky)",
+    "contentSnippet": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\nThat's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program.\nThe FCC seems to have fully drunk the orbital data center Kool-Aid, promising that the plan will \"bring the human race closer to a Kardashev II civilizati …\nRead the full story at The Verge.",
+    "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
+    "id": "https://www.theverge.com/?p=1058124",
+    "isoDate": "2026-12-24T12:00:00.000Z",
     "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "claude-is-refusing-to-do-a-ton-of-math-now"
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "the-night-sky-is-not-your-server-farm"
   },
   {
     "title": "(No AI) Animating worlds",
@@ -56,38 +56,37 @@
     "slug": "a-sonnet-for-another-machine"
   },
   {
-    "creator": "Amiee Flynn-Curran",
-    "title": "(No AI) A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-    "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-    "pubDate": "Wed, 23 Dec 2026 10:30:00 +0000",
-    "dc:creator": "Amiee Flynn-Curran",
-    "content": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-    "contentSnippet": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-    "guid": "6b256a99de91bf915b2366ae",
+    "creator": "Ej Dickson ",
+    "title": "(No AI) The Year the Internet Learned to Stop Worrying and Love Fake Content",
+    "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+    "pubDate": "Thu, 24 Dec 2026 11:00:00 +0000",
+    "dc:creator": "Ej Dickson ",
+    "content": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+    "contentSnippet": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+    "guid": "6b1b0787c5c4c89e6fbbf499",
     "categories": [
-      "Science",
+      "Culture",
+      "Culture / Digital Culture"
+    ],
+    "isoDate": "2026-12-24T11:00:00.000Z",
+    "source": "Wired AI",
+    "slug": "the-year-the-internet-learned-to-stop-worrying-and-love-fake-content"
+  },
+  {
+    "creator": "Lauren Goode",
+    "title": "(No AI) Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+    "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+    "pubDate": "Thu, 24 Dec 2026 11:00:00 +0000",
+    "dc:creator": "Lauren Goode",
+    "content": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+    "contentSnippet": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+    "guid": "6b1b0b2a4246e5f8c5c454db",
+    "categories": [
       "Business",
       "Business / Artificial Intelligence"
     ],
-    "isoDate": "2026-12-23T10:30:00.000Z",
+    "isoDate": "2026-12-24T11:00:00.000Z",
     "source": "Wired AI",
-    "slug": "a-former-student-tricked-me-for-a-new-york-times-story-about-ai-he-missed-the-point"
-  },
-  {
-    "creator": "Isabella Ward",
-    "title": "(No AI) Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-    "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-    "pubDate": "Wed, 23 Dec 2026 07:00:00 +0000",
-    "dc:creator": "Isabella Ward",
-    "content": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-    "contentSnippet": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-    "guid": "6b23b674937e836bbabb557b",
-    "categories": [
-      "Security",
-      "Security / National Security"
-    ],
-    "isoDate": "2026-12-23T07:00:00.000Z",
-    "source": "Wired AI",
-    "slug": "meet-the-eu-s-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place"
+    "slug": "silicon-valley-is-having-a-spiritual-reckoning-it-starts-with-the-pope"
   }
 ]
