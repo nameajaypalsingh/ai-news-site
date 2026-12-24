@@ -1,5 +1,19 @@
 [
   {
+    "title": "(No AI) Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "pubDate": "2026-12-24T18:00:00.000Z",
+    "author": "Dominic Preston",
+    "content": "![A photo of the Rabbit R1.](https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100)\n\nRabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having [previously launched](https://www.theverge.com/ai-artificial-intelligence/999094/rabbit-ai-agent-os3) on macOS, Windows, and Linux in September.\n\nWhen the R1 was released in 2024 it underwhelmed - _The Verge_ gave it [3/10 in our review](https://www.theverge.com/2024/5/2/24147159/rabbit-r1-review-ai-gadget), calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions.\n\nWhile the R1 launched as a mostly standalone AI gadget, Rabbit fou …\n\n[Read the full story at The Verge.](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)",
+    "contentSnippet": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.\nWhen the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review, calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions.\nWhile the R1 launched as a mostly standalone AI gadget, Rabbit fou …\nRead the full story at The Verge.",
+    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
+    "id": "https://www.theverge.com/?p=1062692",
+    "isoDate": "2026-12-24T18:00:00.000Z",
+    "source": "The Verge AI",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "slug": "rabbit-r1-gets-a-rebirth-with-os3-software-overhaul"
+  },
+  {
     "title": "(No AI) Meta employees knew AI answers might ‘drive traffic away from publishers’",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
     "pubDate": "2026-12-24T13:08:03.000Z",
@@ -12,20 +26,6 @@
     "source": "The Verge AI",
     "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "slug": "meta-employees-knew-ai-answers-might-drive-traffic-away-from-publishers"
-  },
-  {
-    "title": "(No AI) The night sky is not your server farm",
-    "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-    "pubDate": "2026-12-24T12:00:00.000Z",
-    "author": "Georgina Torbet",
-    "content": "![Art of a data center superimposed on an outer space background.](https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100)\n\nEveryone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\n\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\n\nThat's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program.\n\nThe FCC seems to have fully drunk the orbital data center Kool-Aid, [promising](https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-0) that the plan will \"bring the human race closer to a Kardashev II civilizati …\n\n[Read the full story at The Verge.](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky)",
-    "contentSnippet": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\nThat's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program.\nThe FCC seems to have fully drunk the orbital data center Kool-Aid, promising that the plan will \"bring the human race closer to a Kardashev II civilizati …\nRead the full story at The Verge.",
-    "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
-    "id": "https://www.theverge.com/?p=1058124",
-    "isoDate": "2026-12-24T12:00:00.000Z",
-    "source": "The Verge AI",
-    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "slug": "the-night-sky-is-not-your-server-farm"
   },
   {
     "title": "(No AI) Animating worlds",
@@ -54,6 +54,28 @@
     "isoDate": "2026-12-23T00:00:00.000Z",
     "source": "OpenAI",
     "slug": "a-sonnet-for-another-machine"
+  },
+  {
+    "title": "(No AI) Bringing real-time security oversight to AI agents",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "pubDate": "Tue, 22 Dec 2026 14:02:46 +0000",
+    "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "contentSnippet": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "guid": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "isoDate": "2026-12-22T14:02:46.000Z",
+    "source": "Google DeepMind",
+    "slug": "bringing-real-time-security-oversight-to-ai-agents"
+  },
+  {
+    "title": "(No AI) Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "pubDate": "Wed, 16 Dec 2026 20:03:38 +0000",
+    "content": "",
+    "contentSnippet": "",
+    "guid": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "isoDate": "2026-12-16T20:03:38.000Z",
+    "source": "Google DeepMind",
+    "slug": "pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live-duplex-1"
   },
   {
     "creator": "Ej Dickson ",
